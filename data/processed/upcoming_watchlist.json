@@ -90,7 +90,7 @@
       "away_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.853
+          "p_shots_gt0.5": 0.852
         },
         {
           "player": "Mohamed Belloumi",
@@ -212,7 +212,7 @@
       "home_watch": [
         {
           "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.884
+          "p_shots_gt0.5": 0.883
         },
         {
           "player": "Jo\u00e3o Pedro",
@@ -736,7 +736,7 @@
       "away_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.872
+          "p_shots_gt0.5": 0.871
         },
         {
           "player": "Mohamed Belloumi",
@@ -770,7 +770,7 @@
       "away_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.872
+          "p_shots_gt0.5": 0.871
         },
         {
           "player": "Mohamed Belloumi",
