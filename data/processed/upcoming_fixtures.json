@@ -1,41 +1,5 @@
 [
   {
-    "fixture_id": "fpl_114",
-    "home": "Everton",
-    "away": "Liverpool",
-    "kickoff": "2026-11-29T12:00:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_112",
-    "home": "Brighton",
-    "away": "Newcastle",
-    "kickoff": "2026-11-29T14:05:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_113",
-    "home": "Crystal Palace",
-    "away": "Hull City",
-    "kickoff": "2026-11-29T14:05:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_115",
-    "home": "Fulham",
-    "away": "Bournemouth",
-    "kickoff": "2026-11-29T14:05:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_120",
-    "home": "Sunderland",
-    "away": "Spurs",
-    "kickoff": "2026-11-29T14:05:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_111",
-    "home": "Arsenal",
-    "away": "Man City",
-    "kickoff": "2026-11-29T16:30:00+00:00"
-  },
-  {
     "fixture_id": "fpl_125",
     "home": "Coventry City",
     "away": "Ipswich Town",

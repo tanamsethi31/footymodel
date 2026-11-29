@@ -1,29 +1,8 @@
 {
-  "refreshed_at": "2026-11-27T18:02:17.486500+00:00",
+  "refreshed_at": "2026-11-29T16:52:35.274134+00:00",
   "horizon_days": 10,
   "source": "fantasy-premier-league",
   "fixtures": [
-    {
-      "fixture_id": "fpl_119",
-      "league_id": 39,
-      "home": "Nott'm Forest",
-      "away": "Chelsea",
-      "kickoff": "2026-11-27T20:00:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_117",
-      "league_id": 39,
-      "home": "Leeds",
-      "away": "Coventry City",
-      "kickoff": "2026-11-28T15:00:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_118",
-      "league_id": 39,
-      "home": "Man Utd",
-      "away": "Brentford",
-      "kickoff": "2026-11-28T15:00:00+00:00"
-    },
     {
       "fixture_id": "fpl_116",
       "league_id": 39,
