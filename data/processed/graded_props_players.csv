@@ -1,221 +1,221 @@
 fixture_id,kickoff,home,away,player,team,proxy_xi,actual_shots,actual_sot,actual_xg,p_shots_gt0.5,p_shots_gt1.5,p_shots_gt2.5,p_sot_gt0.5,p_sot_gt1.5
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Caoimhin Kelleher,Brentford,True,,,,0.0,0.0,0.0,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Michael Kayode,Brentford,True,,,,0.368,0.099,0.023,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Kristoffer Ajer,Brentford,True,,,,0.402,0.119,0.03,0.231,0.037
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Vitaly Janelt,Brentford,True,,,,0.501,0.191,0.063,0.224,0.035
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Thiago,Brentford,True,,,,0.84,0.62,0.42,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Keane Lewis-Potter,Brentford,True,,,,0.678,0.375,0.183,0.622,0.308
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Jaidon Anthony,Brentford,True,,,,0.766,0.497,0.29,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Sepp van den Berg,Brentford,True,,,,0.489,0.182,0.058,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Mathias Jensen,Brentford,True,,,,0.605,0.289,0.121,0.251,0.045
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Dango Ouattara,Brentford,True,,,,0.834,0.609,0.407,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Yehor Yarmolyuk,Brentford,True,,,,0.483,0.177,0.056,0.28,0.056
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Jordan Pickford,Everton,True,,,,0.0,0.0,0.0,0.0,0.0
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,James Tarkowski,Everton,True,,,,0.404,0.121,0.031,0.194,0.026
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Vitalii Mykolenko,Everton,True,,,,0.299,0.064,0.012,0.207,0.03
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Jarrad Branthwaite,Everton,True,,,,0.39,0.112,0.028,0.187,0.024
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,James Garner,Everton,True,,,,0.575,0.258,0.101,0.249,0.044
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Merlin Röhl,Everton,True,,,,0.687,0.385,0.192,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Thierno Barry,Everton,True,,,,0.829,0.601,0.398,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Kiernan Dewsbury-Hall,Everton,True,,,,0.731,0.445,0.242,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Jack Grealish,Everton,True,,,,0.735,0.451,0.247,0.267,0.051
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Harrison Armstrong,Everton,True,,,,0.547,0.232,0.085,,
-hist_brentford_everton_20261123,2026-11-23T15:00:00+00:00,Brentford,Everton,Ainsley Maitland-Niles,Everton,True,,,,0.369,0.1,0.023,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Alisson,Liverpool,True,,,,0.001,0.0,0.0,0.0,0.0
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Virgil van Dijk,Liverpool,True,,,,0.503,0.193,0.064,0.334,0.081
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Jérémy Jacquet,Liverpool,True,,,,0.34,0.084,0.018,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Milos Kerkez,Liverpool,True,,,,0.36,0.094,0.021,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Alexis Mac Allister,Liverpool,True,,,,0.735,0.451,0.247,0.325,0.076
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Florian Wirtz,Liverpool,True,,,,0.792,0.538,0.331,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Bradley Barcola,Liverpool,True,,,,0.785,0.527,0.32,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Víctor Muñoz,Liverpool,True,,,,0.814,0.574,0.369,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Alexander Isak,Liverpool,True,,,,0.864,0.667,0.474,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Treymaurice Nyoni,Liverpool,True,,,,0.669,0.363,0.174,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Ronald Araújo,Liverpool,True,,,,0.275,0.054,0.009,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Senne Lammens,Man United,True,,,,0.0,0.0,0.0,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Leny Yoro,Man United,True,,,,0.245,0.042,0.006,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Harry Maguire,Man United,True,,,,0.406,0.122,0.031,0.165,0.019
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Diogo Dalot,Man United,True,,,,0.406,0.122,0.031,0.164,0.019
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Andrey Santos,Man United,True,,,,0.375,0.103,0.024,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Amad Diallo Traore,Man United,True,,,,0.684,0.382,0.189,0.207,0.03
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Bryan Mbeumo,Man United,True,,,,0.734,0.449,0.245,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Bruno Fernandes,Man United,True,,,,0.746,0.467,0.262,0.36,0.094
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Youri Tielemans,Man United,True,,,,0.507,0.196,0.066,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Carlos Baleba,Man United,True,,,,0.515,0.203,0.069,,
-hist_liverpool_manunited_20261122,2026-11-22T15:00:00+00:00,Liverpool,Man United,Lisandro Martínez,Man United,True,,,,0.335,0.081,0.017,0.163,0.018
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Konstantinos Tzolakis,Hull,True,,,,0.001,0.0,0.0,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Lewie Coyle,Hull,True,,,,0.329,0.078,0.016,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,John Egan,Hull,True,,,,0.358,0.093,0.021,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Semi Ajayi,Hull,True,,,,0.35,0.089,0.019,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Mohamed Belloumi,Hull,True,,,,0.775,0.511,0.304,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Oliver McBurnie,Hull,True,,,,0.757,0.483,0.277,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Regan Slater,Hull,True,,,,0.546,0.231,0.085,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Brooke Norton-Cuffy,Hull,True,,,,0.405,0.121,0.031,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Sorba Thomas,Hull,True,,,,0.616,0.301,0.129,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Matt Crooks,Hull,True,,,,0.468,0.165,0.05,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Lucas Herrington,Hull,True,,,,0.358,0.094,0.021,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Bart Verbruggen,Brighton,True,,,,0.0,0.0,0.0,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Ferdi Kadioglu,Brighton,True,,,,0.497,0.188,0.062,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Lewis Dunk,Brighton,True,,,,0.441,0.146,0.041,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Luka Vuskovic,Brighton,True,,,,0.641,0.33,0.149,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Chema Andres,Brighton,True,,,,0.555,0.239,0.09,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Diego Gómez,Brighton,True,,,,0.786,0.528,0.321,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Maxim De Cuyper,Brighton,True,,,,0.658,0.349,0.164,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Olivier Boscagli,Brighton,True,,,,0.298,0.064,0.012,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Yasin Ayari,Brighton,True,,,,0.739,0.456,0.252,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Pascal Groß,Brighton,True,,,,0.644,0.333,0.152,,
-hist_hull_brighton_20261122,2026-11-22T15:00:00+00:00,Hull,Brighton,Charalampos Kostoulas,Brighton,True,,,,0.894,0.727,0.55,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Lukás Hornícek,Newcastle,True,,,,0.001,0.0,0.0,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Lewis Miley,Newcastle,True,,,,0.424,0.134,0.036,0.126,0.011
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Malick Thiaw,Newcastle,True,,,,0.376,0.103,0.024,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Sven Botman,Newcastle,True,,,,0.418,0.13,0.035,0.128,0.011
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Lewis Hall,Newcastle,True,,,,0.464,0.162,0.049,0.164,0.019
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Nico González,Newcastle,True,,,,0.463,0.161,0.048,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Joelinton,Newcastle,True,,,,0.634,0.322,0.144,0.172,0.021
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Harvey Barnes,Newcastle,True,,,,0.8,0.55,0.343,0.372,0.101
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Yoane Wissa,Newcastle,True,,,,0.798,0.548,0.341,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Matias Fernandez-Pardo,Newcastle,True,,,,0.663,0.355,0.168,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Joe Willock,Newcastle,True,,,,0.71,0.416,0.217,0.168,0.02
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,David Raya,Arsenal,True,,,,0.002,0.0,0.0,0.0,0.0
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Ezri Konsa Ngoyo,Arsenal,True,,,,0.277,0.055,0.009,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Gabriel,Arsenal,True,,,,0.496,0.187,0.061,0.597,0.281
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Declan Rice,Arsenal,True,,,,0.604,0.288,0.12,0.328,0.078
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Riccardo Calafiori,Arsenal,True,,,,0.61,0.295,0.125,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Martin Odegaard,Arsenal,True,,,,0.71,0.416,0.217,0.352,0.09
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Bukayo Saka,Arsenal,True,,,,0.845,0.629,0.43,0.594,0.277
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Bruno Guimarães,Arsenal,True,,,,0.642,0.33,0.15,,
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Ben White,Arsenal,True,,,,0.322,0.075,0.015,0.226,0.036
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Kai Havertz,Arsenal,True,,,,0.814,0.575,0.369,0.424,0.134
-hist_newcastle_arsenal_20261121,2026-11-21T15:00:00+00:00,Newcastle,Arsenal,Eberechi Eze,Arsenal,True,,,,0.842,0.625,0.424,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Antonín Kinsky,Tottenham,True,,,,0.001,0.0,0.0,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Jan Paul van Hecke,Tottenham,True,,,,0.502,0.192,0.064,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Micky van de Ven,Tottenham,True,,,,0.442,0.146,0.042,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Sandro Tonali,Tottenham,True,,,,0.739,0.456,0.252,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Archie Gray,Tottenham,True,,,,0.454,0.155,0.046,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Mohammed Kudus,Tottenham,True,,,,0.857,0.652,0.457,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Dominic Solanke,Tottenham,True,,,,0.886,0.709,0.527,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Omar Marmoush,Tottenham,True,,,,0.917,0.778,0.62,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Tosin Adarabioyo,Tottenham,True,,,,0.49,0.182,0.059,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,James Maddison,Tottenham,True,,,,0.874,0.686,0.498,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Andrew Robertson,Tottenham,True,,,,0.502,0.192,0.064,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Christian Walton,Ipswich,True,,,,0.001,0.0,0.0,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Dara O&#039;Shea,Ipswich,True,,,,0.353,0.091,0.02,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Jacob Greaves,Ipswich,True,,,,0.289,0.06,0.011,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Issa Diop,Ipswich,True,,,,0.249,0.044,0.007,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Guemissongui Ouattara,Ipswich,True,,,,0.425,0.135,0.037,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Leif Davis,Ipswich,True,,,,0.423,0.133,0.036,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Exequiel Palacios,Ipswich,True,,,,0.381,0.106,0.025,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Julio Enciso,Ipswich,True,,,,0.857,0.652,0.457,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Emersonn,Ipswich,True,,,,0.817,0.58,0.375,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Florentino Luís,Ipswich,True,,,,0.433,0.14,0.039,,
-hist_tottenham_ipswich_20261121,2026-11-21T15:00:00+00:00,Tottenham,Ipswich,Daizen Maeda,Ipswich,True,,,,0.688,0.387,0.194,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Carl Rushworth,Coventry,True,,,,0.001,0.0,0.0,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Milan van Ewijk,Coventry,True,,,,0.255,0.046,0.007,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Ethan Pinnock,Coventry,True,,,,0.395,0.115,0.029,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Bobby Thomas,Coventry,True,,,,0.631,0.318,0.141,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Jay Dasilva,Coventry,True,,,,0.375,0.103,0.024,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Matt Grimes,Coventry,True,,,,0.501,0.191,0.063,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Jack Rudoni,Coventry,True,,,,0.779,0.516,0.309,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Tatsuhiro Sakamoto,Coventry,True,,,,0.783,0.523,0.315,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Brandon Thomas-Asante,Coventry,True,,,,0.789,0.533,0.325,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Caleb Yirenkyi,Coventry,True,,,,0.454,0.155,0.046,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Sidiki Chérif,Coventry,True,,,,0.836,0.614,0.412,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Walter Benítez,Crystal Palace,True,,,,0.001,0.0,0.0,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Chris Richards,Crystal Palace,True,,,,0.427,0.136,0.037,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Jaydee Canvot,Crystal Palace,True,,,,0.369,0.1,0.023,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Anan Khalaili,Crystal Palace,True,,,,0.722,0.432,0.231,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Adam Wharton,Crystal Palace,True,,,,0.625,0.311,0.136,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Tyrick Mitchell,Crystal Palace,True,,,,0.415,0.128,0.034,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Daichi Kamada,Crystal Palace,True,,,,0.617,0.303,0.131,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Yeremi Pino,Crystal Palace,True,,,,0.81,0.567,0.361,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Jørgen Strand Larsen,Crystal Palace,True,,,,0.815,0.576,0.37,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Honest Ahanor,Crystal Palace,True,,,,0.388,0.111,0.027,,
-hist_coventry_crystalpalace_20261121,2026-11-21T15:00:00+00:00,Coventry,Crystal Palace,Quinten Timber,Crystal Palace,True,,,,0.701,0.403,0.206,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Josh Acheampong,Chelsea,True,,,,0.361,0.095,0.021,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Maxence Lacroix,Chelsea,True,,,,0.516,0.204,0.07,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Levi Colwill,Chelsea,True,,,,0.367,0.098,0.023,0.231,0.038
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Jorrel Hato,Chelsea,True,,,,0.333,0.08,0.017,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Moisés Caicedo,Chelsea,True,,,,0.525,0.212,0.074,0.209,0.031
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Jordan Henderson,Chelsea,True,,,,0.534,0.22,0.079,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Pedro Neto,Chelsea,True,,,,0.806,0.56,0.354,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Cole Palmer,Chelsea,True,,,,0.901,0.742,0.571,0.526,0.212
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,João Pedro,Chelsea,True,,,,0.869,0.676,0.485,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Morgan Rogers,Chelsea,True,,,,0.832,0.606,0.404,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Emiliano Martinez,Chelsea,True,,,,0.0,0.0,0.0,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,James Trafford,Leeds,True,,,,0.0,0.0,0.0,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,James Justin,Leeds,True,,,,0.437,0.143,0.04,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Tarik Muharemovic,Leeds,True,,,,0.378,0.105,0.025,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Nico Elvedi,Leeds,True,,,,0.312,0.07,0.013,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Jayden Bogle,Leeds,True,,,,0.419,0.131,0.035,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Gabriel Gudmundsson,Leeds,True,,,,0.354,0.091,0.02,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Ethan Ampadu,Leeds,True,,,,0.397,0.117,0.029,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Dominic Calvert-Lewin,Leeds,True,,,,0.751,0.474,0.269,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Anton Stach,Leeds,True,,,,0.652,0.342,0.158,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Ao Tanaka,Leeds,True,,,,0.551,0.236,0.088,,
-hist_chelsea_leeds_20261121,2026-11-21T15:00:00+00:00,Chelsea,Leeds,Noah Okafor,Leeds,True,,,,0.695,0.395,0.2,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Djordje Petrovic,Bournemouth,True,,,,0.0,0.0,0.0,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Adam Smith,Bournemouth,True,,,,0.212,0.032,0.004,0.192,0.026
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,James Hill,Bournemouth,True,,,,0.406,0.122,0.031,0.295,0.062
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,António Silva,Bournemouth,True,,,,0.504,0.194,0.065,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Adrien Truffert,Bournemouth,True,,,,0.402,0.12,0.031,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Tyler Adams,Bournemouth,True,,,,0.408,0.123,0.032,0.279,0.055
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Rayan,Bournemouth,True,,,,0.852,0.644,0.447,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Ryan Christie,Bournemouth,True,,,,0.758,0.484,0.278,0.299,0.064
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Evanilson,Bournemouth,True,,,,0.856,0.65,0.455,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Marcus Tavernier,Bournemouth,True,,,,0.842,0.624,0.424,0.37,0.1
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Lewis Cook,Bournemouth,True,,,,0.393,0.114,0.028,0.225,0.036
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Matz Sels,Nott'm Forest,True,,,,0.0,0.0,0.0,0.0,0.0
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Ousmane Diomande,Nott'm Forest,True,,,,0.426,0.135,0.037,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Murillo,Nott'm Forest,True,,,,0.471,0.168,0.051,0.218,0.034
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Neco Williams,Nott'm Forest,True,,,,0.616,0.301,0.13,0.249,0.044
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Daniel Muñoz,Nott'm Forest,True,,,,0.566,0.25,0.096,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Xaver Schlager,Nott'm Forest,True,,,,0.672,0.366,0.177,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Liam Delap,Nott'm Forest,True,,,,0.848,0.635,0.437,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Jair,Nott'm Forest,True,,,,0.355,0.092,0.02,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,James McAtee,Nott'm Forest,True,,,,0.702,0.405,0.207,,
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Nicolás Domínguez,Nott'm Forest,True,,,,0.582,0.266,0.106,0.253,0.046
-hist_bournemouth_nottmforest_20261121,2026-11-21T15:00:00+00:00,Bournemouth,Nott'm Forest,Dan Ndoye,Nott'm Forest,True,,,,0.777,0.514,0.307,0.0,0.0
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Zion Suzuki,Aston Villa,True,,,,0.001,0.0,0.0,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Matthew Cash,Aston Villa,True,,,,0.539,0.224,0.081,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Victor Lindelöf,Aston Villa,True,,,,0.269,0.051,0.008,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Tyrone Mings,Aston Villa,True,,,,0.463,0.161,0.048,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Boubacar Kamara,Aston Villa,True,,,,0.411,0.125,0.033,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Nicolas Jackson,Aston Villa,True,,,,0.886,0.709,0.528,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Aaron Wan-Bissaka,Aston Villa,True,,,,0.245,0.042,0.006,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,João Gomes,Aston Villa,True,,,,0.538,0.224,0.081,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Emiliano Buendía,Aston Villa,True,,,,0.849,0.638,0.44,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Johan Manzambi,Aston Villa,True,,,,0.895,0.729,0.553,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Alysson Edward,Aston Villa,True,,,,0.805,0.559,0.353,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Robin Roefs,Sunderland,True,,,,0.0,0.0,0.0,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Nordi Mukiele,Sunderland,True,,,,0.509,0.198,0.067,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Noah Sadiki,Sunderland,True,,,,0.457,0.157,0.047,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Reinildo,Sunderland,True,,,,0.18,0.023,0.002,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Trai Hume,Sunderland,True,,,,0.518,0.206,0.071,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Granit Xhaka,Sunderland,True,,,,0.455,0.155,0.046,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Enzo Le Fée,Sunderland,True,,,,0.654,0.345,0.161,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Chris Rigg,Sunderland,True,,,,0.698,0.4,0.204,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Tymur Tutierov,Sunderland,True,,,,0.785,0.526,0.319,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Omar Alderete,Sunderland,True,,,,0.425,0.135,0.037,,
-hist_astonvilla_sunderland_20261121,2026-11-21T15:00:00+00:00,Aston Villa,Sunderland,Luke O&#039;Nien,Sunderland,True,,,,0.406,0.122,0.031,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Gianluigi Donnarumma,Man City,True,,,,0.0,0.0,0.0,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Marc Guehi,Man City,True,,,,0.436,0.142,0.04,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Rúben Dias,Man City,True,,,,0.421,0.132,0.036,0.27,0.052
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Ayyoub Bouaddi,Man City,True,,,,0.553,0.237,0.088,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Iliman Ndiaye,Man City,True,,,,0.717,0.425,0.225,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Erling Haaland,Man City,True,,,,0.905,0.751,0.583,0.733,0.448
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Phil Foden,Man City,True,,,,0.846,0.631,0.432,0.566,0.249
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Jéremy Doku,Man City,True,,,,0.805,0.558,0.352,0.397,0.116
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Matheus Nunes,Man City,True,,,,0.291,0.061,0.011,0.319,0.073
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Nico O&#039;Reilly,Man City,True,,,,0.64,0.328,0.148,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Mateo Kovacic,Man City,True,,,,0.679,0.375,0.184,0.295,0.062
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Bernd Leno,Fulham,True,,,,0.0,0.0,0.0,0.0,0.0
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Timothy Castagne,Fulham,True,,,,0.256,0.047,0.007,0.12,0.01
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,David Affengruber,Fulham,True,,,,0.21,0.031,0.004,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Calvin Bassey,Fulham,True,,,,0.2,0.028,0.003,0.104,0.007
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Antonee Robinson,Fulham,True,,,,0.21,0.031,0.004,0.117,0.009
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Shea Charles,Fulham,True,,,,0.356,0.093,0.021,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Sander Berge,Fulham,True,,,,0.264,0.049,0.008,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Alex Iwobi,Fulham,True,,,,0.556,0.24,0.09,0.2,0.028
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Gonzalo García,Fulham,True,,,,0.693,0.394,0.199,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Oscar Bobb,Fulham,True,,,,0.538,0.224,0.081,,
-hist_mancity_fulham_20261121,2026-11-21T15:00:00+00:00,Man City,Fulham,Joshua King,Fulham,True,,,,0.627,0.313,0.138,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,David Raya,Arsenal,True,,,,0.001,0.0,0.0,0.0,0.0
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Ezri Konsa Ngoyo,Arsenal,True,,,,0.21,0.031,0.004,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Gabriel,Arsenal,True,,,,0.396,0.116,0.029,0.452,0.153
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Declan Rice,Arsenal,True,,,,0.498,0.189,0.062,0.225,0.036
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Riccardo Calafiori,Arsenal,True,,,,0.503,0.193,0.064,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Martin Odegaard,Arsenal,True,,,,0.607,0.291,0.123,0.243,0.042
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Bukayo Saka,Arsenal,True,,,,0.763,0.491,0.285,0.448,0.15
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Bruno Guimarães,Arsenal,True,,,,0.536,0.221,0.079,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Ben White,Arsenal,True,,,,0.246,0.043,0.006,0.15,0.016
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Kai Havertz,Arsenal,True,,,,0.725,0.436,0.235,0.299,0.064
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Eberechi Eze,Arsenal,True,,,,0.759,0.486,0.28,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Gianluigi Donnarumma,Man City,True,,,,0.0,0.0,0.0,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Marc Guehi,Man City,True,,,,0.337,0.082,0.017,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Rúben Dias,Man City,True,,,,0.325,0.076,0.015,0.111,0.008
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Ayyoub Bouaddi,Man City,True,,,,0.442,0.147,0.042,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Iliman Ndiaye,Man City,True,,,,0.607,0.292,0.123,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Erling Haaland,Man City,True,,,,0.838,0.617,0.416,0.42,0.131
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Phil Foden,Man City,True,,,,0.758,0.484,0.278,0.279,0.055
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Jéremy Doku,Man City,True,,,,0.707,0.412,0.213,0.174,0.021
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Matheus Nunes,Man City,True,,,,0.217,0.033,0.004,0.134,0.012
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Nico O&#039;Reilly,Man City,True,,,,0.526,0.213,0.075,,
+hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,Mateo Kovacic,Man City,True,,,,0.567,0.251,0.097,0.123,0.01
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Robin Roefs,Sunderland,True,,,,0.0,0.0,0.0,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Nordi Mukiele,Sunderland,True,,,,0.566,0.25,0.096,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Noah Sadiki,Sunderland,True,,,,0.514,0.203,0.069,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Reinildo,Sunderland,True,,,,0.213,0.032,0.004,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Trai Hume,Sunderland,True,,,,0.576,0.259,0.102,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Granit Xhaka,Sunderland,True,,,,0.511,0.2,0.068,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Enzo Le Fée,Sunderland,True,,,,0.71,0.416,0.217,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Chris Rigg,Sunderland,True,,,,0.752,0.475,0.269,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Tymur Tutierov,Sunderland,True,,,,0.83,0.603,0.4,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Omar Alderete,Sunderland,True,,,,0.48,0.175,0.055,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Luke O&#039;Nien,Sunderland,True,,,,0.46,0.159,0.047,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Antonín Kinsky,Tottenham,True,,,,0.001,0.0,0.0,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Jan Paul van Hecke,Tottenham,True,,,,0.413,0.126,0.033,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Micky van de Ven,Tottenham,True,,,,0.359,0.094,0.021,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Sandro Tonali,Tottenham,True,,,,0.65,0.34,0.157,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Archie Gray,Tottenham,True,,,,0.369,0.1,0.023,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Mohammed Kudus,Tottenham,True,,,,0.788,0.531,0.324,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Dominic Solanke,Tottenham,True,,,,0.825,0.594,0.39,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Omar Marmoush,Tottenham,True,,,,0.868,0.673,0.482,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Tosin Adarabioyo,Tottenham,True,,,,0.402,0.119,0.03,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,James Maddison,Tottenham,True,,,,0.81,0.568,0.362,,
+hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,Andrew Robertson,Tottenham,True,,,,0.413,0.127,0.033,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Bernd Leno,Fulham,True,,,,0.0,0.0,0.0,0.0,0.0
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Timothy Castagne,Fulham,True,,,,0.443,0.147,0.042,0.266,0.05
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,David Affengruber,Fulham,True,,,,0.375,0.103,0.024,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Calvin Bassey,Fulham,True,,,,0.36,0.094,0.021,0.234,0.039
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Antonee Robinson,Fulham,True,,,,0.374,0.103,0.024,0.26,0.048
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Shea Charles,Fulham,True,,,,0.573,0.257,0.1,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Sander Berge,Fulham,True,,,,0.453,0.154,0.045,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Alex Iwobi,Fulham,True,,,,0.775,0.511,0.303,0.409,0.124
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Gonzalo García,Fulham,True,,,,0.875,0.688,0.5,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Oscar Bobb,Fulham,True,,,,0.76,0.488,0.281,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Joshua King,Fulham,True,,,,0.83,0.603,0.4,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Djordje Petrovic,Bournemouth,True,,,,0.0,0.0,0.0,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Adam Smith,Bournemouth,True,,,,0.167,0.019,0.002,0.157,0.017
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,James Hill,Bournemouth,True,,,,0.332,0.08,0.016,0.244,0.042
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,António Silva,Bournemouth,True,,,,0.421,0.132,0.035,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Adrien Truffert,Bournemouth,True,,,,0.329,0.078,0.016,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Tyler Adams,Bournemouth,True,,,,0.334,0.081,0.017,0.23,0.037
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Rayan,Bournemouth,True,,,,0.788,0.531,0.323,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Ryan Christie,Bournemouth,True,,,,0.677,0.373,0.182,0.248,0.043
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Evanilson,Bournemouth,True,,,,0.792,0.538,0.331,,
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Marcus Tavernier,Bournemouth,True,,,,0.775,0.51,0.303,0.31,0.069
+hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Lewis Cook,Bournemouth,True,,,,0.321,0.074,0.015,0.185,0.024
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Walter Benítez,Crystal Palace,True,,,,0.001,0.0,0.0,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Chris Richards,Crystal Palace,True,,,,0.426,0.135,0.037,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Jaydee Canvot,Crystal Palace,True,,,,0.368,0.099,0.023,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Anan Khalaili,Crystal Palace,True,,,,0.72,0.43,0.229,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Adam Wharton,Crystal Palace,True,,,,0.624,0.31,0.135,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Tyrick Mitchell,Crystal Palace,True,,,,0.414,0.127,0.033,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Daichi Kamada,Crystal Palace,True,,,,0.616,0.302,0.13,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Yeremi Pino,Crystal Palace,True,,,,0.809,0.565,0.359,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Jørgen Strand Larsen,Crystal Palace,True,,,,0.814,0.574,0.369,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Honest Ahanor,Crystal Palace,True,,,,0.387,0.11,0.027,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Quinten Timber,Crystal Palace,True,,,,0.699,0.401,0.205,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Konstantinos Tzolakis,Hull,True,,,,0.001,0.0,0.0,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Lewie Coyle,Hull,True,,,,0.312,0.07,0.013,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,John Egan,Hull,True,,,,0.339,0.083,0.017,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Semi Ajayi,Hull,True,,,,0.332,0.08,0.016,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Mohamed Belloumi,Hull,True,,,,0.755,0.48,0.274,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Oliver McBurnie,Hull,True,,,,0.737,0.454,0.25,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Regan Slater,Hull,True,,,,0.524,0.211,0.074,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Brooke Norton-Cuffy,Hull,True,,,,0.384,0.109,0.026,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Sorba Thomas,Hull,True,,,,0.592,0.276,0.113,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Matt Crooks,Hull,True,,,,0.447,0.15,0.043,,
+hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,Lucas Herrington,Hull,True,,,,0.34,0.084,0.018,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Bart Verbruggen,Brighton,True,,,,0.0,0.0,0.0,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Ferdi Kadioglu,Brighton,True,,,,0.524,0.211,0.074,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Lewis Dunk,Brighton,True,,,,0.468,0.165,0.05,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Luka Vuskovic,Brighton,True,,,,0.667,0.361,0.173,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Chema Andres,Brighton,True,,,,0.582,0.266,0.106,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Diego Gómez,Brighton,True,,,,0.808,0.564,0.358,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Maxim De Cuyper,Brighton,True,,,,0.685,0.384,0.19,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Olivier Boscagli,Brighton,True,,,,0.32,0.074,0.015,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Yasin Ayari,Brighton,True,,,,0.763,0.492,0.285,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Pascal Groß,Brighton,True,,,,0.671,0.366,0.176,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Charalampos Kostoulas,Brighton,True,,,,0.908,0.756,0.59,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Lukás Hornícek,Newcastle,True,,,,0.001,0.0,0.0,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Lewis Miley,Newcastle,True,,,,0.406,0.122,0.031,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Malick Thiaw,Newcastle,True,,,,0.358,0.093,0.021,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Sven Botman,Newcastle,True,,,,0.4,0.118,0.03,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Lewis Hall,Newcastle,True,,,,0.444,0.148,0.042,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Nico González,Newcastle,True,,,,0.443,0.147,0.042,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Joelinton,Newcastle,True,,,,0.614,0.299,0.128,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Harvey Barnes,Newcastle,True,,,,0.783,0.523,0.315,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Yoane Wissa,Newcastle,True,,,,0.781,0.521,0.313,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Matias Fernandez-Pardo,Newcastle,True,,,,0.644,0.332,0.151,,
+hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,Joe Willock,Newcastle,True,,,,0.691,0.39,0.196,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Jordan Pickford,Everton,True,,,,0.0,0.0,0.0,0.0,0.0
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,James Tarkowski,Everton,True,,,,0.343,0.085,0.018,0.175,0.021
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Vitalii Mykolenko,Everton,True,,,,0.249,0.044,0.007,0.187,0.024
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Jarrad Branthwaite,Everton,True,,,,0.331,0.079,0.016,0.168,0.02
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,James Garner,Everton,True,,,,0.504,0.194,0.064,0.225,0.035
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Merlin Röhl,Everton,True,,,,0.617,0.303,0.131,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Thierno Barry,Everton,True,,,,0.773,0.508,0.301,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Kiernan Dewsbury-Hall,Everton,True,,,,0.664,0.357,0.169,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Jack Grealish,Everton,True,,,,0.668,0.362,0.173,0.242,0.041
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Harrison Armstrong,Everton,True,,,,0.477,0.172,0.054,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Ainsley Maitland-Niles,Everton,True,,,,0.312,0.07,0.013,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Alisson,Liverpool,True,,,,0.001,0.0,0.0,0.0,0.0
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Virgil van Dijk,Liverpool,True,,,,0.473,0.169,0.052,0.239,0.04
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Jérémy Jacquet,Liverpool,True,,,,0.315,0.072,0.014,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Milos Kerkez,Liverpool,True,,,,0.334,0.081,0.017,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Alexis Mac Allister,Liverpool,True,,,,0.706,0.41,0.212,0.231,0.038
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Florian Wirtz,Liverpool,True,,,,0.766,0.497,0.29,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Bradley Barcola,Liverpool,True,,,,0.759,0.486,0.28,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Víctor Muñoz,Liverpool,True,,,,0.789,0.533,0.326,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Alexander Isak,Liverpool,True,,,,0.844,0.627,0.428,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Treymaurice Nyoni,Liverpool,True,,,,0.638,0.326,0.147,,
+hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,Ronald Araújo,Liverpool,True,,,,0.255,0.046,0.007,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Christian Walton,Ipswich,True,,,,0.001,0.0,0.0,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Dara O&#039;Shea,Ipswich,True,,,,0.398,0.117,0.029,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Jacob Greaves,Ipswich,True,,,,0.329,0.078,0.016,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Issa Diop,Ipswich,True,,,,0.285,0.058,0.01,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Guemissongui Ouattara,Ipswich,True,,,,0.474,0.17,0.052,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Leif Davis,Ipswich,True,,,,0.471,0.168,0.051,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Exequiel Palacios,Ipswich,True,,,,0.428,0.137,0.038,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Julio Enciso,Ipswich,True,,,,0.888,0.713,0.533,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Emersonn,Ipswich,True,,,,0.854,0.646,0.45,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Florentino Luís,Ipswich,True,,,,0.483,0.176,0.056,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Daizen Maeda,Ipswich,True,,,,0.737,0.454,0.25,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Zion Suzuki,Aston Villa,True,,,,0.001,0.0,0.0,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Matthew Cash,Aston Villa,True,,,,0.523,0.21,0.073,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Victor Lindelöf,Aston Villa,True,,,,0.259,0.047,0.007,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Tyrone Mings,Aston Villa,True,,,,0.447,0.15,0.043,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Boubacar Kamara,Aston Villa,True,,,,0.397,0.116,0.029,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Nicolas Jackson,Aston Villa,True,,,,0.876,0.69,0.504,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Aaron Wan-Bissaka,Aston Villa,True,,,,0.235,0.039,0.005,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,João Gomes,Aston Villa,True,,,,0.522,0.21,0.073,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Emiliano Buendía,Aston Villa,True,,,,0.838,0.617,0.416,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Johan Manzambi,Aston Villa,True,,,,0.886,0.709,0.528,,
+hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,Alysson Edward,Aston Villa,True,,,,0.792,0.538,0.331,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Senne Lammens,Man United,True,,,,0.0,0.0,0.0,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Leny Yoro,Man United,True,,,,0.383,0.108,0.026,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Harry Maguire,Man United,True,,,,0.581,0.265,0.106,0.268,0.051
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Diogo Dalot,Man United,True,,,,0.581,0.265,0.106,0.266,0.05
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Andrey Santos,Man United,True,,,,0.547,0.231,0.085,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Amad Diallo Traore,Man United,True,,,,0.838,0.616,0.415,0.329,0.078
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Bryan Mbeumo,Man United,True,,,,0.872,0.682,0.493,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Bruno Fernandes,Man United,True,,,,0.88,0.698,0.513,0.526,0.213
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Youri Tielemans,Man United,True,,,,0.687,0.385,0.192,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Carlos Baleba,Man United,True,,,,0.694,0.395,0.2,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Lisandro Martínez,Man United,True,,,,0.499,0.19,0.062,0.265,0.05
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Caoimhin Kelleher,Brentford,True,,,,0.0,0.0,0.0,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Michael Kayode,Brentford,True,,,,0.304,0.067,0.012,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Kristoffer Ajer,Brentford,True,,,,0.335,0.081,0.017,0.226,0.036
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Vitaly Janelt,Brentford,True,,,,0.426,0.135,0.037,0.219,0.034
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Thiago,Brentford,True,,,,0.78,0.518,0.311,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Keane Lewis-Potter,Brentford,True,,,,0.601,0.285,0.118,0.614,0.299
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Jaidon Anthony,Brentford,True,,,,0.695,0.396,0.2,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Sepp van den Berg,Brentford,True,,,,0.415,0.128,0.034,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Mathias Jensen,Brentford,True,,,,0.526,0.213,0.075,0.245,0.043
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Dango Ouattara,Brentford,True,,,,0.772,0.506,0.299,,
+hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,Yehor Yarmolyuk,Brentford,True,,,,0.41,0.124,0.032,0.273,0.053
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,James Trafford,Leeds,True,,,,0.001,0.0,0.0,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,James Justin,Leeds,True,,,,0.646,0.335,0.153,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Tarik Muharemovic,Leeds,True,,,,0.581,0.264,0.105,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Nico Elvedi,Leeds,True,,,,0.5,0.191,0.063,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Jayden Bogle,Leeds,True,,,,0.627,0.314,0.138,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Gabriel Gudmundsson,Leeds,True,,,,0.553,0.237,0.089,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Ethan Ampadu,Leeds,True,,,,0.603,0.288,0.12,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Dominic Calvert-Lewin,Leeds,True,,,,0.9,0.74,0.568,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Anton Stach,Leeds,True,,,,0.835,0.612,0.411,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Ao Tanaka,Leeds,True,,,,0.756,0.481,0.275,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Noah Okafor,Leeds,True,,,,0.865,0.668,0.477,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Carl Rushworth,Coventry,True,,,,0.001,0.0,0.0,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Milan van Ewijk,Coventry,True,,,,0.242,0.041,0.006,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Ethan Pinnock,Coventry,True,,,,0.376,0.104,0.024,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Bobby Thomas,Coventry,True,,,,0.609,0.293,0.124,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Jay Dasilva,Coventry,True,,,,0.357,0.093,0.021,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Matt Grimes,Coventry,True,,,,0.48,0.174,0.055,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Jack Rudoni,Coventry,True,,,,0.76,0.488,0.282,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Tatsuhiro Sakamoto,Coventry,True,,,,0.765,0.495,0.288,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Brandon Thomas-Asante,Coventry,True,,,,0.771,0.504,0.297,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Caleb Yirenkyi,Coventry,True,,,,0.435,0.141,0.039,,
+hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,Sidiki Chérif,Coventry,True,,,,0.821,0.586,0.381,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Matz Sels,Nott'm Forest,True,,,,0.0,0.0,0.0,0.0,0.0
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Ousmane Diomande,Nott'm Forest,True,,,,0.396,0.116,0.029,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Murillo,Nott'm Forest,True,,,,0.44,0.145,0.041,0.237,0.039
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Neco Williams,Nott'm Forest,True,,,,0.584,0.267,0.107,0.268,0.051
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Daniel Muñoz,Nott'm Forest,True,,,,0.534,0.22,0.079,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Xaver Schlager,Nott'm Forest,True,,,,0.64,0.328,0.148,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Liam Delap,Nott'm Forest,True,,,,0.825,0.594,0.39,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Jair,Nott'm Forest,True,,,,0.329,0.078,0.016,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,James McAtee,Nott'm Forest,True,,,,0.671,0.365,0.176,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Nicolás Domínguez,Nott'm Forest,True,,,,0.55,0.234,0.087,0.273,0.053
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Dan Ndoye,Nott'm Forest,True,,,,0.75,0.472,0.267,0.0,0.0
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Josh Acheampong,Chelsea,True,,,,0.31,0.069,0.013,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Maxence Lacroix,Chelsea,True,,,,0.453,0.154,0.045,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Levi Colwill,Chelsea,True,,,,0.315,0.071,0.014,0.214,0.032
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Jorrel Hato,Chelsea,True,,,,0.285,0.058,0.01,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Moisés Caicedo,Chelsea,True,,,,0.462,0.161,0.048,0.194,0.026
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Jordan Henderson,Chelsea,True,,,,0.472,0.168,0.052,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Pedro Neto,Chelsea,True,,,,0.753,0.476,0.271,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Cole Palmer,Chelsea,True,,,,0.865,0.668,0.476,0.496,0.187
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,João Pedro,Chelsea,True,,,,0.826,0.595,0.391,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Morgan Rogers,Chelsea,True,,,,0.782,0.522,0.315,,
+hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,Emiliano Martinez,Chelsea,True,,,,0.0,0.0,0.0,,
