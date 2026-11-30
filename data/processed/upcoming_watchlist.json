@@ -484,7 +484,7 @@
       "home_watch": [
         {
           "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.83
+          "p_shots_gt0.5": 0.829
         },
         {
           "player": "Jo\u00e3o Pedro",
@@ -574,7 +574,7 @@
         },
         {
           "player": "Oliver McBurnie",
-          "p_shots_gt0.5": 0.763
+          "p_shots_gt0.5": 0.764
         }
       ]
     },
@@ -608,7 +608,7 @@
         },
         {
           "player": "Oliver McBurnie",
-          "p_shots_gt0.5": 0.763
+          "p_shots_gt0.5": 0.764
         }
       ]
     },
