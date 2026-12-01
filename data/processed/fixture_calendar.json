@@ -1,57 +1,8 @@
 {
-  "refreshed_at": "2026-11-29T16:52:35.274134+00:00",
+  "refreshed_at": "2026-12-01T09:59:22.476773+00:00",
   "horizon_days": 10,
   "source": "fantasy-premier-league",
   "fixtures": [
-    {
-      "fixture_id": "fpl_116",
-      "league_id": 39,
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "kickoff": "2026-11-28T17:30:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_114",
-      "league_id": 39,
-      "home": "Everton",
-      "away": "Liverpool",
-      "kickoff": "2026-11-29T12:00:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_112",
-      "league_id": 39,
-      "home": "Brighton",
-      "away": "Newcastle",
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_113",
-      "league_id": 39,
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_115",
-      "league_id": 39,
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_120",
-      "league_id": 39,
-      "home": "Sunderland",
-      "away": "Spurs",
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_111",
-      "league_id": 39,
-      "home": "Arsenal",
-      "away": "Man City",
-      "kickoff": "2026-11-29T16:30:00+00:00"
-    },
     {
       "fixture_id": "fpl_125",
       "league_id": 39,
