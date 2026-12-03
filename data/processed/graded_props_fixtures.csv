@@ -1,11 +1,11 @@
 fixture_id,kickoff,home,away,home_goals,away_goals,home_shots,away_shots,understat_match_id,proxy_xi,n_players_graded,source
-hist_arsenal_mancity_20261129,2026-11-29T15:00:00+00:00,Arsenal,Man City,2,2,13,15,,True,0,backfill_proxy_xi
-hist_sunderland_tottenham_20261129,2026-11-29T15:00:00+00:00,Sunderland,Tottenham,0,2,7,10,,True,0,backfill_proxy_xi
+hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,2,1,12,13,,True,0,backfill_proxy_xi
+hist_brentford_arsenal_20261202,2026-12-02T15:00:00+00:00,Brentford,Arsenal,1,1,13,17,,True,0,backfill_proxy_xi
+hist_bournemouth_brighton_20261202,2026-12-02T15:00:00+00:00,Bournemouth,Brighton,0,0,13,15,,True,0,backfill_proxy_xi
+hist_astonvilla_everton_20261202,2026-12-02T15:00:00+00:00,Aston Villa,Everton,2,1,14,14,,True,0,backfill_proxy_xi
+hist_mancity_leeds_20261202,2026-12-02T15:00:00+00:00,Man City,Leeds,2,0,11,9,,True,0,backfill_proxy_xi
+hist_liverpool_sunderland_20261202,2026-12-02T15:00:00+00:00,Liverpool,Sunderland,2,1,27,10,,True,0,backfill_proxy_xi
+hist_hull_nottmforest_20261202,2026-12-02T15:00:00+00:00,Hull,Nott'm Forest,1,1,17,12,,True,0,backfill_proxy_xi
+hist_chelsea_crystalpalace_20261202,2026-12-02T15:00:00+00:00,Chelsea,Crystal Palace,2,1,24,9,,True,0,backfill_proxy_xi
+hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,2,0,21,13,,True,0,backfill_proxy_xi
 hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,1,2,8,11,,True,0,backfill_proxy_xi
-hist_crystalpalace_hull_20261129,2026-11-29T15:00:00+00:00,Crystal Palace,Hull,2,3,9,11,,True,0,backfill_proxy_xi
-hist_brighton_newcastle_20261129,2026-11-29T15:00:00+00:00,Brighton,Newcastle,0,1,26,6,,True,0,backfill_proxy_xi
-hist_everton_liverpool_20261129,2026-11-29T15:00:00+00:00,Everton,Liverpool,1,1,14,21,,True,0,backfill_proxy_xi
-hist_ipswich_astonvilla_20261128,2026-11-28T15:00:00+00:00,Ipswich,Aston Villa,2,2,14,21,,True,0,backfill_proxy_xi
-hist_manunited_brentford_20261128,2026-11-28T15:00:00+00:00,Man United,Brentford,0,4,25,12,,True,0,backfill_proxy_xi
-hist_leeds_coventry_20261128,2026-11-28T15:00:00+00:00,Leeds,Coventry,3,0,22,8,,True,0,backfill_proxy_xi
-hist_nottmforest_chelsea_20261127,2026-11-27T15:00:00+00:00,Nott'm Forest,Chelsea,3,2,10,9,,True,0,backfill_proxy_xi
