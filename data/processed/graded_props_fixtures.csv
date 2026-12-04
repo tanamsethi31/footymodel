@@ -1,4 +1,5 @@
 fixture_id,kickoff,home,away,home_goals,away_goals,home_shots,away_shots,understat_match_id,proxy_xi,n_players_graded,source
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,1,1,12,9,,True,0,backfill_proxy_xi
 hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,2,1,12,13,,True,0,backfill_proxy_xi
 hist_brentford_arsenal_20261202,2026-12-02T15:00:00+00:00,Brentford,Arsenal,1,1,13,17,,True,0,backfill_proxy_xi
 hist_bournemouth_brighton_20261202,2026-12-02T15:00:00+00:00,Bournemouth,Brighton,0,0,13,15,,True,0,backfill_proxy_xi
@@ -8,4 +9,3 @@ hist_liverpool_sunderland_20261202,2026-12-02T15:00:00+00:00,Liverpool,Sunderlan
 hist_hull_nottmforest_20261202,2026-12-02T15:00:00+00:00,Hull,Nott'm Forest,1,1,17,12,,True,0,backfill_proxy_xi
 hist_chelsea_crystalpalace_20261202,2026-12-02T15:00:00+00:00,Chelsea,Crystal Palace,2,1,24,9,,True,0,backfill_proxy_xi
 hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,2,0,21,13,,True,0,backfill_proxy_xi
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,1,2,8,11,,True,0,backfill_proxy_xi

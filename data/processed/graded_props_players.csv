@@ -1,4 +1,26 @@
 fixture_id,kickoff,home,away,player,team,proxy_xi,actual_shots,actual_sot,actual_xg,p_shots_gt0.5,p_shots_gt1.5,p_shots_gt2.5,p_sot_gt0.5,p_sot_gt1.5
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Antonín Kinsky,Tottenham,True,,,,0.001,0.0,0.0,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Jan Paul van Hecke,Tottenham,True,,,,0.422,0.132,0.036,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Micky van de Ven,Tottenham,True,,,,0.367,0.099,0.023,0.233,0.038
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Sandro Tonali,Tottenham,True,,,,0.66,0.352,0.166,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Archie Gray,Tottenham,True,,,,0.378,0.105,0.025,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Mohammed Kudus,Tottenham,True,,,,0.796,0.544,0.337,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Dominic Solanke,Tottenham,True,,,,0.832,0.606,0.404,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Omar Marmoush,Tottenham,True,,,,0.874,0.685,0.496,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Tosin Adarabioyo,Tottenham,True,,,,0.411,0.125,0.033,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,James Maddison,Tottenham,True,,,,0.817,0.58,0.375,0.416,0.128
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Andrew Robertson,Tottenham,True,,,,0.422,0.133,0.036,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Bernd Leno,Fulham,True,,,,0.0,0.0,0.0,0.0,0.0
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Timothy Castagne,Fulham,True,,,,0.377,0.104,0.025,0.181,0.023
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,David Affengruber,Fulham,True,,,,0.316,0.072,0.014,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Calvin Bassey,Fulham,True,,,,0.302,0.066,0.012,0.158,0.017
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Antonee Robinson,Fulham,True,,,,0.315,0.072,0.014,0.177,0.022
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Shea Charles,Fulham,True,,,,0.501,0.192,0.063,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Sander Berge,Fulham,True,,,,0.387,0.11,0.027,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Alex Iwobi,Fulham,True,,,,0.711,0.417,0.218,0.292,0.061
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Gonzalo García,Fulham,True,,,,0.827,0.598,0.394,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Oscar Bobb,Fulham,True,,,,0.695,0.396,0.2,,
+hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,Joshua King,Fulham,True,,,,0.774,0.508,0.301,,
 hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,Lukás Hornícek,Newcastle,True,,,,0.001,0.0,0.0,,
 hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,Lewis Miley,Newcastle,True,,,,0.482,0.176,0.056,0.27,0.052
 hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,Malick Thiaw,Newcastle,True,,,,0.43,0.138,0.038,,
@@ -197,25 +219,3 @@ hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,Julio 
 hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,Emersonn,Ipswich,True,,,,0.876,0.689,0.502,,
 hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,Florentino Luís,Ipswich,True,,,,0.518,0.206,0.071,,
 hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,Daizen Maeda,Ipswich,True,,,,0.769,0.501,0.294,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Bernd Leno,Fulham,True,,,,0.0,0.0,0.0,0.0,0.0
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Timothy Castagne,Fulham,True,,,,0.443,0.147,0.042,0.266,0.05
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,David Affengruber,Fulham,True,,,,0.375,0.103,0.024,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Calvin Bassey,Fulham,True,,,,0.36,0.094,0.021,0.234,0.039
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Antonee Robinson,Fulham,True,,,,0.374,0.103,0.024,0.26,0.048
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Shea Charles,Fulham,True,,,,0.573,0.257,0.1,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Sander Berge,Fulham,True,,,,0.453,0.154,0.045,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Alex Iwobi,Fulham,True,,,,0.775,0.511,0.303,0.409,0.124
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Gonzalo García,Fulham,True,,,,0.875,0.688,0.5,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Oscar Bobb,Fulham,True,,,,0.76,0.488,0.281,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Joshua King,Fulham,True,,,,0.83,0.603,0.4,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Djordje Petrovic,Bournemouth,True,,,,0.0,0.0,0.0,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Adam Smith,Bournemouth,True,,,,0.167,0.019,0.002,0.157,0.017
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,James Hill,Bournemouth,True,,,,0.332,0.08,0.016,0.244,0.042
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,António Silva,Bournemouth,True,,,,0.421,0.132,0.035,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Adrien Truffert,Bournemouth,True,,,,0.329,0.078,0.016,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Tyler Adams,Bournemouth,True,,,,0.334,0.081,0.017,0.23,0.037
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Rayan,Bournemouth,True,,,,0.788,0.531,0.323,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Ryan Christie,Bournemouth,True,,,,0.677,0.373,0.182,0.248,0.043
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Evanilson,Bournemouth,True,,,,0.792,0.538,0.331,,
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Marcus Tavernier,Bournemouth,True,,,,0.775,0.51,0.303,0.31,0.069
-hist_fulham_bournemouth_20261129,2026-11-29T15:00:00+00:00,Fulham,Bournemouth,Lewis Cook,Bournemouth,True,,,,0.321,0.074,0.015,0.185,0.024
