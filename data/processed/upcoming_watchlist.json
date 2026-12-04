@@ -985,6 +985,176 @@
           "p_shots_gt0.5": 0.647
         }
       ]
+    },
+    {
+      "fixture_id": "fpl_141",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Bukayo Saka",
+          "p_shots_gt0.5": 0.887
+        },
+        {
+          "player": "Eberechi Eze",
+          "p_shots_gt0.5": 0.885
+        },
+        {
+          "player": "Kai Havertz",
+          "p_shots_gt0.5": 0.862
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "David Brooks",
+          "p_shots_gt0.5": 0.771
+        },
+        {
+          "player": "Evanilson",
+          "p_shots_gt0.5": 0.743
+        },
+        {
+          "player": "Rayan",
+          "p_shots_gt0.5": 0.738
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_142",
+      "home": "Brighton",
+      "away": "Everton",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Charalampos Kostoulas",
+          "p_shots_gt0.5": 0.908
+        },
+        {
+          "player": "Malick Yalcouy\u00e9",
+          "p_shots_gt0.5": 0.825
+        },
+        {
+          "player": "Diego G\u00f3mez",
+          "p_shots_gt0.5": 0.809
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Thierno Barry",
+          "p_shots_gt0.5": 0.771
+        },
+        {
+          "player": "Tyrique George",
+          "p_shots_gt0.5": 0.753
+        },
+        {
+          "player": "Brennan Johnson",
+          "p_shots_gt0.5": 0.679
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_150",
+      "home": "Sunderland",
+      "away": "Nott'm Forest",
+      "kickoff": "2026-12-13T14:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Wilson Isidor",
+          "p_shots_gt0.5": 0.895
+        },
+        {
+          "player": "Tymur Tutierov",
+          "p_shots_gt0.5": 0.838
+        },
+        {
+          "player": "Brian Brobbey",
+          "p_shots_gt0.5": 0.813
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Liam Delap",
+          "p_shots_gt0.5": 0.852
+        },
+        {
+          "player": "Igor Jesus",
+          "p_shots_gt0.5": 0.843
+        },
+        {
+          "player": "Morgan Gibbs-White",
+          "p_shots_gt0.5": 0.791
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_143",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "kickoff": "2026-12-13T16:30:00+00:00",
+      "home_watch": [
+        {
+          "player": "Taiwo Awoniyi",
+          "p_shots_gt0.5": 0.858
+        },
+        {
+          "player": "Sidiki Ch\u00e9rif",
+          "p_shots_gt0.5": 0.843
+        },
+        {
+          "player": "Brandon Thomas-Asante",
+          "p_shots_gt0.5": 0.797
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Johan Manzambi",
+          "p_shots_gt0.5": 0.899
+        },
+        {
+          "player": "Nicolas Jackson",
+          "p_shots_gt0.5": 0.89
+        },
+        {
+          "player": "Emiliano Buend\u00eda",
+          "p_shots_gt0.5": 0.855
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_144",
+      "home": "Crystal Palace",
+      "away": "Man Utd",
+      "kickoff": "2026-12-13T19:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Eddie Nketiah",
+          "p_shots_gt0.5": 0.873
+        },
+        {
+          "player": "J\u00f8rgen Strand Larsen",
+          "p_shots_gt0.5": 0.775
+        },
+        {
+          "player": "Yeremi Pino",
+          "p_shots_gt0.5": 0.769
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Matheus Cunha",
+          "p_shots_gt0.5": 0.846
+        },
+        {
+          "player": "Bruno Fernandes",
+          "p_shots_gt0.5": 0.815
+        },
+        {
+          "player": "Marcus Rashford",
+          "p_shots_gt0.5": 0.807
+        }
+      ]
     }
   ]
 }
