@@ -1,11 +1,11 @@
 fixture_id,kickoff,home,away,home_goals,away_goals,home_shots,away_shots,understat_match_id,proxy_xi,n_players_graded,source
-hist_tottenham_fulham_20261203,2026-12-03T15:00:00+00:00,Tottenham,Fulham,1,1,12,9,,True,0,backfill_proxy_xi
-hist_newcastle_manunited_20261202,2026-12-02T15:00:00+00:00,Newcastle,Man United,2,1,12,13,,True,0,backfill_proxy_xi
-hist_brentford_arsenal_20261202,2026-12-02T15:00:00+00:00,Brentford,Arsenal,1,1,13,17,,True,0,backfill_proxy_xi
-hist_bournemouth_brighton_20261202,2026-12-02T15:00:00+00:00,Bournemouth,Brighton,0,0,13,15,,True,0,backfill_proxy_xi
-hist_astonvilla_everton_20261202,2026-12-02T15:00:00+00:00,Aston Villa,Everton,2,1,14,14,,True,0,backfill_proxy_xi
-hist_mancity_leeds_20261202,2026-12-02T15:00:00+00:00,Man City,Leeds,2,0,11,9,,True,0,backfill_proxy_xi
-hist_liverpool_sunderland_20261202,2026-12-02T15:00:00+00:00,Liverpool,Sunderland,2,1,27,10,,True,0,backfill_proxy_xi
-hist_hull_nottmforest_20261202,2026-12-02T15:00:00+00:00,Hull,Nott'm Forest,1,1,17,12,,True,0,backfill_proxy_xi
-hist_chelsea_crystalpalace_20261202,2026-12-02T15:00:00+00:00,Chelsea,Crystal Palace,2,1,24,9,,True,0,backfill_proxy_xi
-hist_coventry_ipswich_20261201,2026-12-01T15:00:00+00:00,Coventry,Ipswich,2,0,21,13,,True,0,backfill_proxy_xi
+hist_tottenham_arsenal_20261206,2026-12-06T15:00:00+00:00,Tottenham,Arsenal,1,1,13,10,,True,0,backfill_proxy_xi
+hist_newcastle_sunderland_20261206,2026-12-06T15:00:00+00:00,Newcastle,Sunderland,0,1,20,5,,True,0,backfill_proxy_xi
+hist_everton_fulham_20261206,2026-12-06T15:00:00+00:00,Everton,Fulham,2,2,20,15,,True,0,backfill_proxy_xi
+hist_brentford_mancity_20261205,2026-12-05T15:00:00+00:00,Brentford,Man City,1,1,14,17,,True,0,backfill_proxy_xi
+hist_nottmforest_brighton_20261205,2026-12-05T15:00:00+00:00,Nott'm Forest,Brighton,0,0,14,16,,True,0,backfill_proxy_xi
+hist_manunited_coventry_20261205,2026-12-05T15:00:00+00:00,Man United,Coventry,3,1,25,10,,True,0,backfill_proxy_xi
+hist_leeds_ipswich_20261205,2026-12-05T15:00:00+00:00,Leeds,Ipswich,2,1,10,6,,True,0,backfill_proxy_xi
+hist_bournemouth_hull_20261205,2026-12-05T15:00:00+00:00,Bournemouth,Hull,0,2,24,6,,True,0,backfill_proxy_xi
+hist_astonvilla_crystalpalace_20261205,2026-12-05T15:00:00+00:00,Aston Villa,Crystal Palace,3,3,22,5,,True,0,backfill_proxy_xi
+hist_chelsea_liverpool_20261205,2026-12-05T15:00:00+00:00,Chelsea,Liverpool,3,0,23,9,,True,0,backfill_proxy_xi
