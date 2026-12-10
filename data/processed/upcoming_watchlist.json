@@ -178,7 +178,7 @@
       "home_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.893
+          "p_shots_gt0.5": 0.892
         },
         {
           "player": "Mohamed Belloumi",
@@ -283,11 +283,11 @@
           "p_shots_gt0.5": 0.887
         },
         {
-          "player": "Lewis Koumas",
-          "p_shots_gt0.5": 0.878
+          "player": "Cody Gakpo",
+          "p_shots_gt0.5": 0.877
         },
         {
-          "player": "Cody Gakpo",
+          "player": "Lewis Koumas",
           "p_shots_gt0.5": 0.877
         }
       ],
@@ -654,7 +654,7 @@
       "home_watch": [
         {
           "player": "David Brooks",
-          "p_shots_gt0.5": 0.916
+          "p_shots_gt0.5": 0.915
         },
         {
           "player": "Evanilson",
@@ -688,7 +688,7 @@
       "home_watch": [
         {
           "player": "David Brooks",
-          "p_shots_gt0.5": 0.916
+          "p_shots_gt0.5": 0.915
         },
         {
           "player": "Evanilson",
