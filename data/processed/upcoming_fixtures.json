@@ -112,5 +112,65 @@
     "home": "Chelsea",
     "away": "Aston Villa",
     "kickoff": "2026-12-21T20:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31340",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31341",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31342",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31343",
+    "home": "Everton",
+    "away": "Sunderland",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31344",
+    "home": "Fulham",
+    "away": "Brighton",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31349",
+    "home": "Hull",
+    "away": "Liverpool",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31345",
+    "home": "Ipswich",
+    "away": "Brentford",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31346",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31347",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "us_31348",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "kickoff": "2026-12-26T15:00:00+00:00"
   }
 ]
