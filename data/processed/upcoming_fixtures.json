@@ -114,10 +114,10 @@
     "kickoff": "2026-12-21T20:00:00+00:00"
   },
   {
-    "fixture_id": "us_31340",
+    "fixture_id": "fpl_161",
     "home": "Aston Villa",
     "away": "Leeds",
-    "kickoff": "2026-12-26T15:00:00+00:00"
+    "kickoff": "2026-12-26T12:30:00+00:00"
   },
   {
     "fixture_id": "us_31341",
@@ -132,13 +132,13 @@
     "kickoff": "2026-12-26T15:00:00+00:00"
   },
   {
-    "fixture_id": "us_31343",
+    "fixture_id": "fpl_164",
     "home": "Everton",
     "away": "Sunderland",
     "kickoff": "2026-12-26T15:00:00+00:00"
   },
   {
-    "fixture_id": "us_31344",
+    "fixture_id": "fpl_165",
     "home": "Fulham",
     "away": "Brighton",
     "kickoff": "2026-12-26T15:00:00+00:00"
@@ -156,6 +156,12 @@
     "kickoff": "2026-12-26T15:00:00+00:00"
   },
   {
+    "fixture_id": "fpl_167",
+    "home": "Ipswich Town",
+    "away": "Brentford",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
     "fixture_id": "us_31346",
     "home": "Manchester United",
     "away": "Nottingham Forest",
@@ -168,9 +174,45 @@
     "kickoff": "2026-12-26T15:00:00+00:00"
   },
   {
+    "fixture_id": "fpl_170",
+    "home": "Spurs",
+    "away": "Bournemouth",
+    "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
     "fixture_id": "us_31348",
     "home": "Tottenham",
     "away": "Bournemouth",
     "kickoff": "2026-12-26T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_166",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "kickoff": "2026-12-26T17:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_169",
+    "home": "Newcastle",
+    "away": "Man City",
+    "kickoff": "2026-12-26T20:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_162",
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "kickoff": "2026-12-27T14:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_168",
+    "home": "Man Utd",
+    "away": "Nott'm Forest",
+    "kickoff": "2026-12-27T16:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_163",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "kickoff": "2026-12-27T19:00:00+00:00"
   }
 ]

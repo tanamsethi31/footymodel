@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-16T04:15:11.036328+00:00",
+  "refreshed_at": "2026-12-17T19:41:08.906834+00:00",
   "horizon_days": 10,
   "source": "fantasy-premier-league",
   "fixtures": [
@@ -72,6 +72,76 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "kickoff": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_161",
+      "league_id": 39,
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "kickoff": "2026-12-26T12:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_164",
+      "league_id": 39,
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_165",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Brighton",
+      "kickoff": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_167",
+      "league_id": 39,
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_170",
+      "league_id": 39,
+      "home": "Spurs",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_166",
+      "league_id": 39,
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_169",
+      "league_id": 39,
+      "home": "Newcastle",
+      "away": "Man City",
+      "kickoff": "2026-12-26T20:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_162",
+      "league_id": 39,
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_168",
+      "league_id": 39,
+      "home": "Man Utd",
+      "away": "Nott'm Forest",
+      "kickoff": "2026-12-27T16:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_163",
+      "league_id": 39,
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00+00:00"
     }
   ]
 }
