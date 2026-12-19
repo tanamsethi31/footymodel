@@ -1,40 +1,6 @@
 {
   "fixtures": [
     {
-      "fixture_id": "fpl_153",
-      "home": "Brentford",
-      "away": "Newcastle",
-      "kickoff": "2026-12-19T12:30:00+00:00",
-      "home_watch": [
-        {
-          "player": "Thiago",
-          "p_shots_gt0.5": 0.839
-        },
-        {
-          "player": "Dango Ouattara",
-          "p_shots_gt0.5": 0.832
-        },
-        {
-          "player": "Kevin Schade",
-          "p_shots_gt0.5": 0.813
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Harvey Barnes",
-          "p_shots_gt0.5": 0.839
-        },
-        {
-          "player": "Yoane Wissa",
-          "p_shots_gt0.5": 0.838
-        },
-        {
-          "player": "Jacob Murphy",
-          "p_shots_gt0.5": 0.781
-        }
-      ]
-    },
-    {
       "fixture_id": "us_31331",
       "home": "Arsenal",
       "away": "Manchester United",
