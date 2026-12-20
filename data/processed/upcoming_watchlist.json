@@ -1,40 +1,6 @@
 {
   "fixtures": [
     {
-      "fixture_id": "fpl_151",
-      "home": "Arsenal",
-      "away": "Man Utd",
-      "kickoff": "2026-12-20T16:30:00+00:00",
-      "home_watch": [
-        {
-          "player": "Bukayo Saka",
-          "p_shots_gt0.5": 0.866
-        },
-        {
-          "player": "Eberechi Eze",
-          "p_shots_gt0.5": 0.863
-        },
-        {
-          "player": "Kai Havertz",
-          "p_shots_gt0.5": 0.838
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Matheus Cunha",
-          "p_shots_gt0.5": 0.797
-        },
-        {
-          "player": "Bruno Fernandes",
-          "p_shots_gt0.5": 0.761
-        },
-        {
-          "player": "Marcus Rashford",
-          "p_shots_gt0.5": 0.752
-        }
-      ]
-    },
-    {
       "fixture_id": "fpl_155",
       "home": "Chelsea",
       "away": "Aston Villa",
