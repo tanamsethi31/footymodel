@@ -5,227 +5,317 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Footymodel PL matchday
 BEGIN:VEVENT
 UID:footymodel-1@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T123000Z
-DTEND:20261220T140000Z
-SUMMARY:Footymodel poll: Brighton v Ipswich Town
-DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-ko-2@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:KO Brighton v Ipswich Town
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-3@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T123000Z
-DTEND:20261220T140000Z
-SUMMARY:Footymodel poll: Nott'm Forest v Everton
-DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-ko-4@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:KO Nott'm Forest v Everton
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-5@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T123000Z
-DTEND:20261220T140000Z
-SUMMARY:Footymodel poll: Sunderland v Crystal Palace
-DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-ko-6@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:KO Sunderland v Crystal Palace
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-7@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T150000Z
-DTEND:20261220T163000Z
-SUMMARY:Footymodel poll: Arsenal v Man Utd
-DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-ko-8@local
-DTSTAMP:20261221T010751Z
-DTSTART:20261220T163000Z
-DTEND:20261220T183000Z
-SUMMARY:KO Arsenal v Man Utd
-END:VEVENT
-BEGIN:VEVENT
-UID:footymodel-9@local
-DTSTAMP:20261221T010751Z
+DTSTAMP:20261221T174650Z
 DTSTART:20261221T183000Z
 DTEND:20261221T200000Z
 SUMMARY:Footymodel poll: Chelsea v Aston Villa
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-10@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-2@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261221T200000Z
 DTEND:20261221T220000Z
 SUMMARY:KO Chelsea v Aston Villa
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-11@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-3@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T110000Z
 DTEND:20261226T123000Z
 SUMMARY:Footymodel poll: Aston Villa v Leeds
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-12@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-4@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T123000Z
 DTEND:20261226T143000Z
 SUMMARY:KO Aston Villa v Leeds
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-13@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-5@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T133000Z
 DTEND:20261226T150000Z
 SUMMARY:Footymodel poll: Everton v Sunderland
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-14@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-6@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:KO Everton v Sunderland
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-15@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-7@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T133000Z
 DTEND:20261226T150000Z
 SUMMARY:Footymodel poll: Fulham v Brighton
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-16@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-8@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:KO Fulham v Brighton
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-17@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-9@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T133000Z
 DTEND:20261226T150000Z
 SUMMARY:Footymodel poll: Ipswich Town v Brentford
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-18@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-10@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:KO Ipswich Town v Brentford
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-19@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-11@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T133000Z
 DTEND:20261226T150000Z
 SUMMARY:Footymodel poll: Spurs v Bournemouth
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-20@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-12@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:KO Spurs v Bournemouth
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-21@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-13@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T160000Z
 DTEND:20261226T173000Z
 SUMMARY:Footymodel poll: Hull City v Liverpool
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-22@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-14@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
 SUMMARY:KO Hull City v Liverpool
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-23@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-15@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T183000Z
 DTEND:20261226T200000Z
 SUMMARY:Footymodel poll: Newcastle v Man City
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-24@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-16@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
 SUMMARY:KO Newcastle v Man City
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-25@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-17@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T123000Z
 DTEND:20261227T140000Z
 SUMMARY:Footymodel poll: Coventry City v Chelsea
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-26@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-18@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
 SUMMARY:KO Coventry City v Chelsea
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-27@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-19@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T150000Z
 DTEND:20261227T163000Z
 SUMMARY:Footymodel poll: Man Utd v Nott'm Forest
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-28@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-20@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T163000Z
 DTEND:20261227T183000Z
 SUMMARY:KO Man Utd v Nott'm Forest
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-29@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-21@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T173000Z
 DTEND:20261227T190000Z
 SUMMARY:Footymodel poll: Crystal Palace v Arsenal
 DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
 END:VEVENT
 BEGIN:VEVENT
-UID:footymodel-ko-30@local
-DTSTAMP:20261221T010751Z
+UID:footymodel-ko-22@local
+DTSTAMP:20261221T174650Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:KO Crystal Palace v Arsenal
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-23@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T180000Z
+DTEND:20261229T193000Z
+SUMMARY:Footymodel poll: Hull City v Leeds
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-24@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:KO Hull City v Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-25@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T180000Z
+DTEND:20261229T193000Z
+SUMMARY:Footymodel poll: Spurs v Brighton
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-26@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:KO Spurs v Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-27@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T184500Z
+DTEND:20261229T201500Z
+SUMMARY:Footymodel poll: Everton v Man City
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-28@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261229T201500Z
+DTEND:20261229T221500Z
+SUMMARY:KO Everton v Man City
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-29@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Footymodel poll: Coventry City v Brentford
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-30@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:KO Coventry City v Brentford
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-31@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Footymodel poll: Crystal Palace v Bournemouth
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-32@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:KO Crystal Palace v Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-33@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Footymodel poll: Fulham v Arsenal
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-34@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:KO Fulham v Arsenal
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-35@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Footymodel poll: Man Utd v Sunderland
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-36@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:KO Man Utd v Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-37@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Footymodel poll: Newcastle v Nott'm Forest
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-38@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:KO Newcastle v Nott'm Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-39@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T184500Z
+DTEND:20261230T201500Z
+SUMMARY:Footymodel poll: Aston Villa v Liverpool
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-40@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:KO Aston Villa v Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-41@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T184500Z
+DTEND:20261230T201500Z
+SUMMARY:Footymodel poll: Ipswich Town v Chelsea
+DESCRIPTION:Start on home Wi-Fi:\n./scripts/matchday_laptop.sh loop 900 --push\nOr trigger self-hosted workflow live_poll_props_selfhosted.yml
+END:VEVENT
+BEGIN:VEVENT
+UID:footymodel-ko-42@local
+DTSTAMP:20261221T174650Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:KO Ipswich Town v Chelsea
 END:VEVENT
 END:VCALENDAR

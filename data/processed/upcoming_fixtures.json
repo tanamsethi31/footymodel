@@ -108,10 +108,52 @@
     "kickoff": "2026-12-27T19:00:00+00:00"
   },
   {
-    "fixture_id": "us_31350",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "kickoff": "2026-12-30T20:00:00+00:00"
+    "fixture_id": "fpl_176",
+    "home": "Hull City",
+    "away": "Leeds",
+    "kickoff": "2026-12-29T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_180",
+    "home": "Spurs",
+    "away": "Brighton",
+    "kickoff": "2026-12-29T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_174",
+    "home": "Everton",
+    "away": "Man City",
+    "kickoff": "2026-12-29T20:15:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_172",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "kickoff": "2026-12-30T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_173",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "kickoff": "2026-12-30T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_175",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "kickoff": "2026-12-30T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_178",
+    "home": "Man Utd",
+    "away": "Sunderland",
+    "kickoff": "2026-12-30T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_179",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "kickoff": "2026-12-30T19:30:00+00:00"
   },
   {
     "fixture_id": "us_31351",
@@ -120,21 +162,9 @@
     "kickoff": "2026-12-30T20:00:00+00:00"
   },
   {
-    "fixture_id": "us_31352",
-    "home": "Crystal Palace",
-    "away": "Bournemouth",
-    "kickoff": "2026-12-30T20:00:00+00:00"
-  },
-  {
     "fixture_id": "us_31359",
     "home": "Everton",
     "away": "Manchester City",
-    "kickoff": "2026-12-30T20:00:00+00:00"
-  },
-  {
-    "fixture_id": "us_31353",
-    "home": "Fulham",
-    "away": "Arsenal",
     "kickoff": "2026-12-30T20:00:00+00:00"
   },
   {
@@ -166,5 +196,17 @@
     "home": "Tottenham",
     "away": "Brighton",
     "kickoff": "2026-12-30T20:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_171",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "kickoff": "2026-12-30T20:15:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_177",
+    "home": "Ipswich Town",
+    "away": "Chelsea",
+    "kickoff": "2026-12-30T20:15:00+00:00"
   }
 ]
