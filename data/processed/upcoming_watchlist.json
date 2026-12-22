@@ -1,40 +1,6 @@
 {
   "fixtures": [
     {
-      "fixture_id": "fpl_155",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "kickoff": "2026-12-21T20:00:00+00:00",
-      "home_watch": [
-        {
-          "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.888
-        },
-        {
-          "player": "Jo\u00e3o Pedro",
-          "p_shots_gt0.5": 0.854
-        },
-        {
-          "player": "Danny Welbeck",
-          "p_shots_gt0.5": 0.831
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Johan Manzambi",
-          "p_shots_gt0.5": 0.793
-        },
-        {
-          "player": "Nicolas Jackson",
-          "p_shots_gt0.5": 0.782
-        },
-        {
-          "player": "Emiliano Buend\u00eda",
-          "p_shots_gt0.5": 0.73
-        }
-      ]
-    },
-    {
       "fixture_id": "fpl_161",
       "home": "Aston Villa",
       "away": "Leeds",
@@ -80,7 +46,7 @@
         },
         {
           "player": "Sidiki Ch\u00e9rif",
-          "p_shots_gt0.5": 0.793
+          "p_shots_gt0.5": 0.794
         },
         {
           "player": "Brandon Thomas-Asante",
@@ -216,7 +182,7 @@
         },
         {
           "player": "Mohamed Belloumi",
-          "p_shots_gt0.5": 0.727
+          "p_shots_gt0.5": 0.726
         },
         {
           "player": "Oliver McBurnie",
@@ -322,7 +288,7 @@
         },
         {
           "player": "Marcus Rashford",
-          "p_shots_gt0.5": 0.863
+          "p_shots_gt0.5": 0.862
         }
       ],
       "away_watch": [
@@ -420,7 +386,7 @@
         },
         {
           "player": "Mohamed Belloumi",
-          "p_shots_gt0.5": 0.727
+          "p_shots_gt0.5": 0.726
         },
         {
           "player": "Oliver McBurnie",
@@ -488,7 +454,7 @@
         },
         {
           "player": "Sidiki Ch\u00e9rif",
-          "p_shots_gt0.5": 0.793
+          "p_shots_gt0.5": 0.794
         },
         {
           "player": "Brandon Thomas-Asante",
@@ -526,7 +492,7 @@
         },
         {
           "player": "Marcus Rashford",
-          "p_shots_gt0.5": 0.863
+          "p_shots_gt0.5": 0.862
         }
       ],
       "away_watch": [
