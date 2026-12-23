@@ -1087,6 +1087,550 @@
           "p_shots_gt0.5": 0.839
         }
       ]
+    },
+    {
+      "fixture_id": "fpl_186",
+      "home": "Leeds",
+      "away": "Everton",
+      "kickoff": "2027-01-01T20:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Dominic Calvert-Lewin",
+          "p_shots_gt0.5": 0.852
+        },
+        {
+          "player": "Noah Okafor",
+          "p_shots_gt0.5": 0.809
+        },
+        {
+          "player": "Anton Stach",
+          "p_shots_gt0.5": 0.771
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Thierno Barry",
+          "p_shots_gt0.5": 0.822
+        },
+        {
+          "player": "Tyrique George",
+          "p_shots_gt0.5": 0.806
+        },
+        {
+          "player": "Brennan Johnson",
+          "p_shots_gt0.5": 0.741
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_184",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "kickoff": "2027-01-02T12:30:00+00:00",
+      "home_watch": [
+        {
+          "player": "Charalampos Kostoulas",
+          "p_shots_gt0.5": 0.896
+        },
+        {
+          "player": "Malick Yalcouy\u00e9",
+          "p_shots_gt0.5": 0.807
+        },
+        {
+          "player": "Diego G\u00f3mez",
+          "p_shots_gt0.5": 0.791
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Matheus Cunha",
+          "p_shots_gt0.5": 0.823
+        },
+        {
+          "player": "Bruno Fernandes",
+          "p_shots_gt0.5": 0.79
+        },
+        {
+          "player": "Marcus Rashford",
+          "p_shots_gt0.5": 0.781
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31361",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Bukayo Saka",
+          "p_shots_gt0.5": 0.911
+        },
+        {
+          "player": "Eberechi Eze",
+          "p_shots_gt0.5": 0.908
+        },
+        {
+          "player": "Kai Havertz",
+          "p_shots_gt0.5": 0.889
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Julio Enciso",
+          "p_shots_gt0.5": 0.798
+        },
+        {
+          "player": "Emersonn",
+          "p_shots_gt0.5": 0.753
+        },
+        {
+          "player": "Jaden Philogene-Bidace",
+          "p_shots_gt0.5": 0.705
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_181",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Bukayo Saka",
+          "p_shots_gt0.5": 0.911
+        },
+        {
+          "player": "Eberechi Eze",
+          "p_shots_gt0.5": 0.908
+        },
+        {
+          "player": "Kai Havertz",
+          "p_shots_gt0.5": 0.889
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Julio Enciso",
+          "p_shots_gt0.5": 0.798
+        },
+        {
+          "player": "Emersonn",
+          "p_shots_gt0.5": 0.753
+        },
+        {
+          "player": "Jaden Philogene-Bidace",
+          "p_shots_gt0.5": 0.705
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31360",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "David Brooks",
+          "p_shots_gt0.5": 0.867
+        },
+        {
+          "player": "Evanilson",
+          "p_shots_gt0.5": 0.846
+        },
+        {
+          "player": "Rayan",
+          "p_shots_gt0.5": 0.842
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Johan Manzambi",
+          "p_shots_gt0.5": 0.856
+        },
+        {
+          "player": "Nicolas Jackson",
+          "p_shots_gt0.5": 0.847
+        },
+        {
+          "player": "Emiliano Buend\u00eda",
+          "p_shots_gt0.5": 0.804
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_183",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Thiago",
+          "p_shots_gt0.5": 0.827
+        },
+        {
+          "player": "Dango Ouattara",
+          "p_shots_gt0.5": 0.82
+        },
+        {
+          "player": "Kevin Schade",
+          "p_shots_gt0.5": 0.8
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Eddie Nketiah",
+          "p_shots_gt0.5": 0.869
+        },
+        {
+          "player": "J\u00f8rgen Strand Larsen",
+          "p_shots_gt0.5": 0.769
+        },
+        {
+          "player": "Yeremi Pino",
+          "p_shots_gt0.5": 0.763
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31363",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Charalampos Kostoulas",
+          "p_shots_gt0.5": 0.896
+        },
+        {
+          "player": "Malick Yalcouy\u00e9",
+          "p_shots_gt0.5": 0.807
+        },
+        {
+          "player": "Diego G\u00f3mez",
+          "p_shots_gt0.5": 0.791
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Matheus Cunha",
+          "p_shots_gt0.5": 0.823
+        },
+        {
+          "player": "Bruno Fernandes",
+          "p_shots_gt0.5": 0.79
+        },
+        {
+          "player": "Marcus Rashford",
+          "p_shots_gt0.5": 0.781
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31364",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Cole Palmer",
+          "p_shots_gt0.5": 0.892
+        },
+        {
+          "player": "Jo\u00e3o Pedro",
+          "p_shots_gt0.5": 0.858
+        },
+        {
+          "player": "Danny Welbeck",
+          "p_shots_gt0.5": 0.835
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Harvey Barnes",
+          "p_shots_gt0.5": 0.761
+        },
+        {
+          "player": "Yoane Wissa",
+          "p_shots_gt0.5": 0.76
+        },
+        {
+          "player": "Jacob Murphy",
+          "p_shots_gt0.5": 0.692
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31365",
+      "home": "Leeds",
+      "away": "Everton",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Dominic Calvert-Lewin",
+          "p_shots_gt0.5": 0.852
+        },
+        {
+          "player": "Noah Okafor",
+          "p_shots_gt0.5": 0.809
+        },
+        {
+          "player": "Anton Stach",
+          "p_shots_gt0.5": 0.771
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Thierno Barry",
+          "p_shots_gt0.5": 0.822
+        },
+        {
+          "player": "Tyrique George",
+          "p_shots_gt0.5": 0.806
+        },
+        {
+          "player": "Brennan Johnson",
+          "p_shots_gt0.5": 0.741
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31366",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Alexander Isak",
+          "p_shots_gt0.5": 0.92
+        },
+        {
+          "player": "Cody Gakpo",
+          "p_shots_gt0.5": 0.912
+        },
+        {
+          "player": "Lewis Koumas",
+          "p_shots_gt0.5": 0.912
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Taiwo Awoniyi",
+          "p_shots_gt0.5": 0.744
+        },
+        {
+          "player": "Sidiki Ch\u00e9rif",
+          "p_shots_gt0.5": 0.723
+        },
+        {
+          "player": "Brandon Thomas-Asante",
+          "p_shots_gt0.5": 0.664
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_187",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Alexander Isak",
+          "p_shots_gt0.5": 0.92
+        },
+        {
+          "player": "Cody Gakpo",
+          "p_shots_gt0.5": 0.912
+        },
+        {
+          "player": "Lewis Koumas",
+          "p_shots_gt0.5": 0.912
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Taiwo Awoniyi",
+          "p_shots_gt0.5": 0.744
+        },
+        {
+          "player": "Sidiki Ch\u00e9rif",
+          "p_shots_gt0.5": 0.723
+        },
+        {
+          "player": "Brandon Thomas-Asante",
+          "p_shots_gt0.5": 0.664
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31367",
+      "home": "Manchester City",
+      "away": "Tottenham",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Erling Haaland",
+          "p_shots_gt0.5": 0.915
+        },
+        {
+          "player": "Mathis Cherki",
+          "p_shots_gt0.5": 0.866
+        },
+        {
+          "player": "Phil Foden",
+          "p_shots_gt0.5": 0.86
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Omar Marmoush",
+          "p_shots_gt0.5": 0.726
+        },
+        {
+          "player": "Dominic Solanke",
+          "p_shots_gt0.5": 0.667
+        },
+        {
+          "player": "S\u00e1vio",
+          "p_shots_gt0.5": 0.652
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_189",
+      "home": "Nott'm Forest",
+      "away": "Fulham",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Liam Delap",
+          "p_shots_gt0.5": 0.859
+        },
+        {
+          "player": "Igor Jesus",
+          "p_shots_gt0.5": 0.849
+        },
+        {
+          "player": "Morgan Gibbs-White",
+          "p_shots_gt0.5": 0.799
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Gonzalo Garc\u00eda",
+          "p_shots_gt0.5": 0.835
+        },
+        {
+          "player": "C\u00e9sar Palacios",
+          "p_shots_gt0.5": 0.804
+        },
+        {
+          "player": "Joshua King",
+          "p_shots_gt0.5": 0.783
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31369",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Liam Delap",
+          "p_shots_gt0.5": 0.859
+        },
+        {
+          "player": "Igor Jesus",
+          "p_shots_gt0.5": 0.849
+        },
+        {
+          "player": "Morgan Gibbs-White",
+          "p_shots_gt0.5": 0.799
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Gonzalo Garc\u00eda",
+          "p_shots_gt0.5": 0.835
+        },
+        {
+          "player": "C\u00e9sar Palacios",
+          "p_shots_gt0.5": 0.804
+        },
+        {
+          "player": "Joshua King",
+          "p_shots_gt0.5": 0.783
+        }
+      ]
+    },
+    {
+      "fixture_id": "us_31368",
+      "home": "Sunderland",
+      "away": "Hull",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Wilson Isidor",
+          "p_shots_gt0.5": 0.905
+        },
+        {
+          "player": "Tymur Tutierov",
+          "p_shots_gt0.5": 0.853
+        },
+        {
+          "player": "Brian Brobbey",
+          "p_shots_gt0.5": 0.828
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Joe Gelhardt",
+          "p_shots_gt0.5": 0.874
+        },
+        {
+          "player": "Mohamed Belloumi",
+          "p_shots_gt0.5": 0.783
+        },
+        {
+          "player": "Oliver McBurnie",
+          "p_shots_gt0.5": 0.771
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_190",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "kickoff": "2027-01-02T15:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Wilson Isidor",
+          "p_shots_gt0.5": 0.905
+        },
+        {
+          "player": "Tymur Tutierov",
+          "p_shots_gt0.5": 0.853
+        },
+        {
+          "player": "Brian Brobbey",
+          "p_shots_gt0.5": 0.828
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Joe Gelhardt",
+          "p_shots_gt0.5": 0.874
+        },
+        {
+          "player": "Mohamed Belloumi",
+          "p_shots_gt0.5": 0.783
+        },
+        {
+          "player": "Oliver McBurnie",
+          "p_shots_gt0.5": 0.771
+        }
+      ]
     }
   ]
 }
