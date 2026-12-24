@@ -26,7 +26,7 @@
         },
         {
           "player": "Noah Okafor",
-          "p_shots_gt0.5": 0.756
+          "p_shots_gt0.5": 0.757
         },
         {
           "player": "Anton Stach",
@@ -552,11 +552,11 @@
       "home_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.903
+          "p_shots_gt0.5": 0.902
         },
         {
           "player": "Mohamed Belloumi",
-          "p_shots_gt0.5": 0.824
+          "p_shots_gt0.5": 0.823
         },
         {
           "player": "Oliver McBurnie",
@@ -594,7 +594,7 @@
         },
         {
           "player": "Brennan Johnson",
-          "p_shots_gt0.5": 0.623
+          "p_shots_gt0.5": 0.624
         }
       ],
       "away_watch": [
@@ -730,7 +730,7 @@
         },
         {
           "player": "Marcus Rashford",
-          "p_shots_gt0.5": 0.871
+          "p_shots_gt0.5": 0.87
         }
       ],
       "away_watch": [
@@ -832,7 +832,7 @@
         },
         {
           "player": "Brennan Johnson",
-          "p_shots_gt0.5": 0.623
+          "p_shots_gt0.5": 0.624
         }
       ],
       "away_watch": [
@@ -858,11 +858,11 @@
       "home_watch": [
         {
           "player": "Joe Gelhardt",
-          "p_shots_gt0.5": 0.903
+          "p_shots_gt0.5": 0.902
         },
         {
           "player": "Mohamed Belloumi",
-          "p_shots_gt0.5": 0.824
+          "p_shots_gt0.5": 0.823
         },
         {
           "player": "Oliver McBurnie",
@@ -906,7 +906,7 @@
       "away_watch": [
         {
           "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.895
+          "p_shots_gt0.5": 0.894
         },
         {
           "player": "Jo\u00e3o Pedro",
@@ -934,7 +934,7 @@
         },
         {
           "player": "Marcus Rashford",
-          "p_shots_gt0.5": 0.871
+          "p_shots_gt0.5": 0.87
         }
       ],
       "away_watch": [
@@ -994,7 +994,7 @@
       "home_watch": [
         {
           "player": "Omar Marmoush",
-          "p_shots_gt0.5": 0.859
+          "p_shots_gt0.5": 0.858
         },
         {
           "player": "Dominic Solanke",
@@ -1008,7 +1008,7 @@
       "away_watch": [
         {
           "player": "Charalampos Kostoulas",
-          "p_shots_gt0.5": 0.876
+          "p_shots_gt0.5": 0.875
         },
         {
           "player": "Malick Yalcouy\u00e9",
@@ -1076,7 +1076,7 @@
       "away_watch": [
         {
           "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.895
+          "p_shots_gt0.5": 0.894
         },
         {
           "player": "Jo\u00e3o Pedro",
@@ -1284,7 +1284,7 @@
         },
         {
           "player": "J\u00f8rgen Strand Larsen",
-          "p_shots_gt0.5": 0.769
+          "p_shots_gt0.5": 0.77
         },
         {
           "player": "Yeremi Pino",
