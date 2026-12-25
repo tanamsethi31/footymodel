@@ -228,12 +228,6 @@
     "kickoff": "2027-01-02T15:00:00+00:00"
   },
   {
-    "fixture_id": "us_31360",
-    "home": "Bournemouth",
-    "away": "Aston Villa",
-    "kickoff": "2027-01-02T15:00:00+00:00"
-  },
-  {
     "fixture_id": "fpl_183",
     "home": "Brentford",
     "away": "Crystal Palace",
@@ -298,5 +292,23 @@
     "home": "Sunderland",
     "away": "Hull City",
     "kickoff": "2027-01-02T15:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_182",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
+    "kickoff": "2027-01-02T17:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_185",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "kickoff": "2027-01-03T14:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_188",
+    "home": "Man City",
+    "away": "Spurs",
+    "kickoff": "2027-01-03T16:30:00+00:00"
   }
 ]
