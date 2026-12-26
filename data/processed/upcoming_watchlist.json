@@ -1,40 +1,6 @@
 {
   "fixtures": [
     {
-      "fixture_id": "fpl_169",
-      "home": "Newcastle",
-      "away": "Man City",
-      "kickoff": "2026-12-26T20:00:00+00:00",
-      "home_watch": [
-        {
-          "player": "Harvey Barnes",
-          "p_shots_gt0.5": 0.732
-        },
-        {
-          "player": "Yoane Wissa",
-          "p_shots_gt0.5": 0.731
-        },
-        {
-          "player": "Jacob Murphy",
-          "p_shots_gt0.5": 0.661
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Erling Haaland",
-          "p_shots_gt0.5": 0.889
-        },
-        {
-          "player": "Mathis Cherki",
-          "p_shots_gt0.5": 0.831
-        },
-        {
-          "player": "Phil Foden",
-          "p_shots_gt0.5": 0.824
-        }
-      ]
-    },
-    {
       "fixture_id": "fpl_162",
       "home": "Coventry City",
       "away": "Chelsea",
