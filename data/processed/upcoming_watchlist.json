@@ -26,7 +26,7 @@
         },
         {
           "player": "Noah Okafor",
-          "p_shots_gt0.5": 0.785
+          "p_shots_gt0.5": 0.786
         },
         {
           "player": "Anton Stach",
@@ -332,7 +332,7 @@
         },
         {
           "player": "Noah Okafor",
-          "p_shots_gt0.5": 0.785
+          "p_shots_gt0.5": 0.786
         },
         {
           "player": "Anton Stach",
@@ -501,12 +501,12 @@
           "p_shots_gt0.5": 0.838
         },
         {
-          "player": "Cody Gakpo",
+          "player": "Lewis Koumas",
           "p_shots_gt0.5": 0.825
         },
         {
-          "player": "Lewis Koumas",
-          "p_shots_gt0.5": 0.825
+          "player": "Cody Gakpo",
+          "p_shots_gt0.5": 0.824
         }
       ]
     },
