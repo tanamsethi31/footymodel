@@ -1,23 +1,5 @@
 [
   {
-    "fixture_id": "fpl_176",
-    "home": "Hull City",
-    "away": "Leeds",
-    "kickoff": "2026-12-29T19:30:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_180",
-    "home": "Spurs",
-    "away": "Brighton",
-    "kickoff": "2026-12-29T19:30:00+00:00"
-  },
-  {
-    "fixture_id": "fpl_174",
-    "home": "Everton",
-    "away": "Man City",
-    "kickoff": "2026-12-29T20:15:00+00:00"
-  },
-  {
     "fixture_id": "fpl_172",
     "home": "Coventry City",
     "away": "Brentford",
