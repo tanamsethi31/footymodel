@@ -240,6 +240,24 @@
     "kickoff": "2027-01-05T20:15:00+00:00"
   },
   {
+    "fixture_id": "fpl_193",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
+    "kickoff": "2027-01-06T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_195",
+    "home": "Fulham",
+    "away": "Spurs",
+    "kickoff": "2027-01-06T19:30:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_196",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "kickoff": "2027-01-06T19:30:00+00:00"
+  },
+  {
     "fixture_id": "us_31370",
     "home": "Arsenal",
     "away": "Brentford",
@@ -249,12 +267,6 @@
     "fixture_id": "us_31371",
     "home": "Brighton",
     "away": "Bournemouth",
-    "kickoff": "2027-01-06T20:00:00+00:00"
-  },
-  {
-    "fixture_id": "us_31372",
-    "home": "Crystal Palace",
-    "away": "Chelsea",
     "kickoff": "2027-01-06T20:00:00+00:00"
   },
   {
@@ -298,5 +310,17 @@
     "home": "Sunderland",
     "away": "Liverpool",
     "kickoff": "2027-01-06T20:00:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_197",
+    "home": "Leeds",
+    "away": "Man City",
+    "kickoff": "2027-01-06T20:15:00+00:00"
+  },
+  {
+    "fixture_id": "fpl_198",
+    "home": "Man Utd",
+    "away": "Newcastle",
+    "kickoff": "2027-01-07T20:00:00+00:00"
   }
 ]

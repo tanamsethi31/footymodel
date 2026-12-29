@@ -1293,6 +1293,74 @@
       ]
     },
     {
+      "fixture_id": "fpl_193",
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "home_watch": [
+        {
+          "player": "Eddie Nketiah",
+          "p_shots_gt0.5": 0.839
+        },
+        {
+          "player": "J\u00f8rgen Strand Larsen",
+          "p_shots_gt0.5": 0.73
+        },
+        {
+          "player": "Yeremi Pino",
+          "p_shots_gt0.5": 0.723
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Cole Palmer",
+          "p_shots_gt0.5": 0.849
+        },
+        {
+          "player": "Jo\u00e3o Pedro",
+          "p_shots_gt0.5": 0.808
+        },
+        {
+          "player": "Danny Welbeck",
+          "p_shots_gt0.5": 0.781
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_196",
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "kickoff": "2027-01-06T19:30:00+00:00",
+      "home_watch": [
+        {
+          "player": "Julio Enciso",
+          "p_shots_gt0.5": 0.93
+        },
+        {
+          "player": "Emersonn",
+          "p_shots_gt0.5": 0.906
+        },
+        {
+          "player": "Jaden Philogene-Bidace",
+          "p_shots_gt0.5": 0.877
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Taiwo Awoniyi",
+          "p_shots_gt0.5": 0.865
+        },
+        {
+          "player": "Sidiki Ch\u00e9rif",
+          "p_shots_gt0.5": 0.851
+        },
+        {
+          "player": "Brandon Thomas-Asante",
+          "p_shots_gt0.5": 0.806
+        }
+      ]
+    },
+    {
       "fixture_id": "us_31370",
       "home": "Arsenal",
       "away": "Brentford",
@@ -1357,40 +1425,6 @@
         {
           "player": "Rayan",
           "p_shots_gt0.5": 0.767
-        }
-      ]
-    },
-    {
-      "fixture_id": "us_31372",
-      "home": "Crystal Palace",
-      "away": "Chelsea",
-      "kickoff": "2027-01-06T20:00:00+00:00",
-      "home_watch": [
-        {
-          "player": "Eddie Nketiah",
-          "p_shots_gt0.5": 0.839
-        },
-        {
-          "player": "J\u00f8rgen Strand Larsen",
-          "p_shots_gt0.5": 0.73
-        },
-        {
-          "player": "Yeremi Pino",
-          "p_shots_gt0.5": 0.723
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Cole Palmer",
-          "p_shots_gt0.5": 0.849
-        },
-        {
-          "player": "Jo\u00e3o Pedro",
-          "p_shots_gt0.5": 0.808
-        },
-        {
-          "player": "Danny Welbeck",
-          "p_shots_gt0.5": 0.781
         }
       ]
     },
@@ -1629,6 +1663,74 @@
         {
           "player": "Cody Gakpo",
           "p_shots_gt0.5": 0.844
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_197",
+      "home": "Leeds",
+      "away": "Man City",
+      "kickoff": "2027-01-06T20:15:00+00:00",
+      "home_watch": [
+        {
+          "player": "Dominic Calvert-Lewin",
+          "p_shots_gt0.5": 0.722
+        },
+        {
+          "player": "Noah Okafor",
+          "p_shots_gt0.5": 0.665
+        },
+        {
+          "player": "Anton Stach",
+          "p_shots_gt0.5": 0.618
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Erling Haaland",
+          "p_shots_gt0.5": 0.898
+        },
+        {
+          "player": "Mathis Cherki",
+          "p_shots_gt0.5": 0.843
+        },
+        {
+          "player": "Phil Foden",
+          "p_shots_gt0.5": 0.836
+        }
+      ]
+    },
+    {
+      "fixture_id": "fpl_198",
+      "home": "Man Utd",
+      "away": "Newcastle",
+      "kickoff": "2027-01-07T20:00:00+00:00",
+      "home_watch": [
+        {
+          "player": "Matheus Cunha",
+          "p_shots_gt0.5": 0.89
+        },
+        {
+          "player": "Bruno Fernandes",
+          "p_shots_gt0.5": 0.864
+        },
+        {
+          "player": "Marcus Rashford",
+          "p_shots_gt0.5": 0.857
+        }
+      ],
+      "away_watch": [
+        {
+          "player": "Harvey Barnes",
+          "p_shots_gt0.5": 0.803
+        },
+        {
+          "player": "Yoane Wissa",
+          "p_shots_gt0.5": 0.802
+        },
+        {
+          "player": "Jacob Murphy",
+          "p_shots_gt0.5": 0.74
         }
       ]
     }

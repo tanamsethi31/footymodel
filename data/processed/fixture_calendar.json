@@ -1,43 +1,8 @@
 {
-  "refreshed_at": "2026-12-27T15:14:27.615297+00:00",
+  "refreshed_at": "2026-12-29T16:23:02.249473+00:00",
   "horizon_days": 10,
   "source": "fantasy-premier-league",
   "fixtures": [
-    {
-      "fixture_id": "fpl_166",
-      "league_id": 39,
-      "home": "Hull City",
-      "away": "Liverpool",
-      "kickoff": "2026-12-26T17:30:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_169",
-      "league_id": 39,
-      "home": "Newcastle",
-      "away": "Man City",
-      "kickoff": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_162",
-      "league_id": 39,
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_168",
-      "league_id": 39,
-      "home": "Man Utd",
-      "away": "Nott'm Forest",
-      "kickoff": "2026-12-27T16:30:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_163",
-      "league_id": 39,
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "kickoff": "2026-12-27T19:00:00+00:00"
-    },
     {
       "fixture_id": "fpl_176",
       "league_id": 39,
@@ -212,6 +177,41 @@
       "home": "Sunderland",
       "away": "Liverpool",
       "kickoff": "2027-01-05T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_193",
+      "league_id": 39,
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_195",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Spurs",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_196",
+      "league_id": 39,
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_197",
+      "league_id": 39,
+      "home": "Leeds",
+      "away": "Man City",
+      "kickoff": "2027-01-06T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_198",
+      "league_id": 39,
+      "home": "Man Utd",
+      "away": "Newcastle",
+      "kickoff": "2027-01-07T20:00:00+00:00"
     }
   ]
 }
