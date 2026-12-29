@@ -9,13 +9,9 @@ import { sortGradedResults } from "./graded";
 const REPO = "tanamsethi31/footymodel";
 const DATA_PATH = "data/processed";
 
-/** Vercel builds must not touch repo-root data/ (Turbopack traces the whole tree). */
-function useLocalProcessedFiles(): boolean {
-  return process.env.VERCEL !== "1";
-}
-
 function localProcessedPath(name: string): string {
-  return path.join(process.cwd(), "..", "data", "processed", name);
+  const directory = process.env.VERCEL === "1" ? "data/snapshot" : "../data/processed";
+  return path.join(process.cwd(), directory, name);
 }
 
 export type GoalsPick = {
@@ -226,7 +222,6 @@ function parseCsvText(text: string): Record<string, string>[] {
 }
 
 async function readLocalText(name: string): Promise<string | null> {
-  if (!useLocalProcessedFiles()) return null;
   try {
     return await readFile(localProcessedPath(name), "utf-8");
   } catch {
@@ -301,86 +296,20 @@ export async function getPaperBankrollSummary(): Promise<PaperBankrollSummary | 
   };
 }
 
-async function readLocalCsv(name: string): Promise<Record<string, string>[]> {
-  if (!useLocalProcessedFiles()) return [];
-  try {
-    const text = await readFile(localProcessedPath(name), "utf-8");
-    const rows = parseCsvText(text);
-    return rows.length > 0 ? rows : [];
-  } catch {
-    return [];
-  }
-}
-
 async function fetchCsv(name: string): Promise<Record<string, string>[]> {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) return readLocalCsv(name);
-  const res = await fetch(
-    `https://api.github.com/repos/${REPO}/contents/${DATA_PATH}/${name}`,
-    {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.raw+json",
-      },
-      // Revalidate frequently - predictions only land a few times a day,
-      // but this keeps the dashboard feeling live without hammering the API.
-      next: { revalidate: 60 },
-    }
-  );
-  if (res.status === 404) return readLocalCsv(name);
-  if (!res.ok) {
-    console.warn(`GitHub fetch ${name}: ${res.status}`);
-    return readLocalCsv(name);
-  }
-  const rows = parseCsvText(await res.text());
-  return rows.length > 0 ? rows : readLocalCsv(name);
+  const text = await fetchTextFile(name);
+  return text ? parseCsvText(text) : [];
 }
 
 async function fetchJsonl(name: string): Promise<Record<string, unknown>[]> {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) return [];
-  const res = await fetch(
-    `https://api.github.com/repos/${REPO}/contents/${DATA_PATH}/${name}`,
-    {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.raw+json",
-      },
-      next: { revalidate: 60 },
-    }
-  );
-  if (res.status === 404) return []; // file doesn't exist yet (no rows logged)
-  if (!res.ok) {
-    console.warn(`GitHub fetch ${name}: ${res.status}`);
-    return [];
-  }
-  const text = await res.text();
-  return text
-    .split("\n")
-    .filter((line) => line.trim().length > 0)
-    .map((line) => JSON.parse(line));
+  const text = await fetchTextFile(name);
+  if (!text) return [];
+  return text.split("\n").filter(line => line.trim()).map(line => JSON.parse(line));
 }
 
 async function fetchJson(name: string): Promise<unknown[]> {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) return [];
-  const res = await fetch(
-    `https://api.github.com/repos/${REPO}/contents/${DATA_PATH}/${name}`,
-    {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.raw+json",
-      },
-      next: { revalidate: 60 },
-    }
-  );
-  if (res.status === 404) return []; // file doesn't exist yet
-  if (!res.ok) {
-    console.warn(`GitHub fetch ${name}: ${res.status}`);
-    return [];
-  }
-  const text = await res.text();
-  return JSON.parse(text);
+  const text = await fetchTextFile(name);
+  return text ? JSON.parse(text) : [];
 }
 
 // The goals CSV's header was written by the FIRST row ever appended
@@ -527,30 +456,9 @@ function parseWatchPlayers(raw: unknown): WatchPlayer[] {
 }
 
 export async function getWatchlists(): Promise<FixtureWatchlist[]> {
-  const token = process.env.GITHUB_TOKEN;
-  // Watchlist is additive UI — never fail the whole dashboard if the file
-  // is missing or GitHub is unhappy (that left production on an old deploy).
-  if (!token) return [];
-  let res: Response;
-  try {
-    res = await fetch(
-      `https://api.github.com/repos/${REPO}/contents/${DATA_PATH}/upcoming_watchlist.json`,
-      {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          Accept: "application/vnd.github.raw+json",
-        },
-        next: { revalidate: 60 },
-      }
-    );
-  } catch {
-    return [];
-  }
-  if (res.status === 404) return [];
-  if (!res.ok) return [];
   let payload: unknown;
   try {
-    payload = JSON.parse(await res.text());
+    payload = await fetchJson("upcoming_watchlist.json");
   } catch {
     return [];
   }
@@ -577,24 +485,9 @@ export async function getWatchlists(): Promise<FixtureWatchlist[]> {
 }
 
 async function fetchCalendarFixtures(): Promise<Record<string, unknown>[]> {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) return [];
-  const res = await fetch(
-    `https://api.github.com/repos/${REPO}/contents/${DATA_PATH}/fixture_calendar.json`,
-    {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.raw+json",
-      },
-      next: { revalidate: 60 },
-    }
-  );
-  if (res.status === 404) return [];
-  if (!res.ok) {
-    console.warn(`GitHub fetch fixture_calendar.json: ${res.status}`);
-    return [];
-  }
-  const payload = JSON.parse(await res.text()) as { fixtures?: unknown };
+  const text = await fetchTextFile("fixture_calendar.json");
+  if (!text) return [];
+  const payload = JSON.parse(text) as { fixtures?: unknown };
   return Array.isArray(payload.fixtures)
     ? (payload.fixtures as Record<string, unknown>[])
     : [];

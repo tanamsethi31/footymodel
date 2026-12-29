@@ -1,0 +1,217 @@
+{
+  "refreshed_at": "2026-12-29T16:23:02.249473+00:00",
+  "horizon_days": 10,
+  "source": "fantasy-premier-league",
+  "fixtures": [
+    {
+      "fixture_id": "fpl_176",
+      "league_id": 39,
+      "home": "Hull City",
+      "away": "Leeds",
+      "kickoff": "2026-12-29T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_180",
+      "league_id": 39,
+      "home": "Spurs",
+      "away": "Brighton",
+      "kickoff": "2026-12-29T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_174",
+      "league_id": 39,
+      "home": "Everton",
+      "away": "Man City",
+      "kickoff": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_172",
+      "league_id": 39,
+      "home": "Coventry City",
+      "away": "Brentford",
+      "kickoff": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_173",
+      "league_id": 39,
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_175",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Arsenal",
+      "kickoff": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_178",
+      "league_id": 39,
+      "home": "Man Utd",
+      "away": "Sunderland",
+      "kickoff": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_179",
+      "league_id": 39,
+      "home": "Newcastle",
+      "away": "Nott'm Forest",
+      "kickoff": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_171",
+      "league_id": 39,
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "kickoff": "2026-12-30T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_177",
+      "league_id": 39,
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_186",
+      "league_id": 39,
+      "home": "Leeds",
+      "away": "Everton",
+      "kickoff": "2027-01-01T20:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_184",
+      "league_id": 39,
+      "home": "Brighton",
+      "away": "Man Utd",
+      "kickoff": "2027-01-02T12:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_181",
+      "league_id": 39,
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_183",
+      "league_id": 39,
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "kickoff": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_187",
+      "league_id": 39,
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_189",
+      "league_id": 39,
+      "home": "Nott'm Forest",
+      "away": "Fulham",
+      "kickoff": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_190",
+      "league_id": 39,
+      "home": "Sunderland",
+      "away": "Hull City",
+      "kickoff": "2027-01-02T15:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_182",
+      "league_id": 39,
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "kickoff": "2027-01-02T17:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_185",
+      "league_id": 39,
+      "home": "Chelsea",
+      "away": "Newcastle",
+      "kickoff": "2027-01-03T14:00:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_188",
+      "league_id": 39,
+      "home": "Man City",
+      "away": "Spurs",
+      "kickoff": "2027-01-03T16:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_191",
+      "league_id": 39,
+      "home": "Arsenal",
+      "away": "Brentford",
+      "kickoff": "2027-01-05T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_192",
+      "league_id": 39,
+      "home": "Brighton",
+      "away": "Bournemouth",
+      "kickoff": "2027-01-05T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_194",
+      "league_id": 39,
+      "home": "Everton",
+      "away": "Aston Villa",
+      "kickoff": "2027-01-05T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_199",
+      "league_id": 39,
+      "home": "Nott'm Forest",
+      "away": "Hull City",
+      "kickoff": "2027-01-05T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_200",
+      "league_id": 39,
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "kickoff": "2027-01-05T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_193",
+      "league_id": 39,
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_195",
+      "league_id": 39,
+      "home": "Fulham",
+      "away": "Spurs",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_196",
+      "league_id": 39,
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "kickoff": "2027-01-06T19:30:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_197",
+      "league_id": 39,
+      "home": "Leeds",
+      "away": "Man City",
+      "kickoff": "2027-01-06T20:15:00+00:00"
+    },
+    {
+      "fixture_id": "fpl_198",
+      "league_id": 39,
+      "home": "Man Utd",
+      "away": "Newcastle",
+      "kickoff": "2027-01-07T20:00:00+00:00"
+    }
+  ]
+}
