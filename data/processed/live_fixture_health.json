@@ -8,5 +8,35 @@
     "kickoff": "2026-08-30T15:00:00+00:00",
     "outcome": "processed",
     "source": "sofascore"
+  },
+  "sofa_16363748": {
+    "away": "Manchester City",
+    "checked_at": "2026-12-29T18:36:50.841903+00:00",
+    "detail": "SofaScore lineups not confirmed or too few matched starters",
+    "fixture_id": "sofa_16363748",
+    "home": "Everton",
+    "kickoff": "2026-12-29T20:15:00+00:00",
+    "outcome": "lineup_unavailable",
+    "source": "sofascore"
+  },
+  "sofa_16363750": {
+    "away": "Leeds United",
+    "checked_at": "2026-12-29T18:36:45.965390+00:00",
+    "detail": "confirmed lineups; 22 model-only player-prop row(s)",
+    "fixture_id": "sofa_16363750",
+    "home": "Hull City",
+    "kickoff": "2026-12-29T19:30:00+00:00",
+    "outcome": "processed_model_only",
+    "source": "sofascore"
+  },
+  "sofa_16363755": {
+    "away": "Brighton & Hove Albion",
+    "checked_at": "2026-12-29T18:36:47.785230+00:00",
+    "detail": "confirmed lineups; 22 model-only player-prop row(s)",
+    "fixture_id": "sofa_16363755",
+    "home": "Tottenham Hotspur",
+    "kickoff": "2026-12-29T19:30:00+00:00",
+    "outcome": "processed_model_only",
+    "source": "sofascore"
   }
 }

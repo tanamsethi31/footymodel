@@ -18,3 +18,5 @@ logged_at,fixture_id,league,kickoff,home,away,n_home_starters_matched,n_away_sta
 2026-10-11T13:04:17.525911,rapid_5795469,E0,2026-10-11T13:00:00.000Z,Crystal Palace,Nottingham Forest,10,8,0.391,2.25,,,rapidapi
 2026-10-11T13:04:18.734456,rapid_5795470,E0,2026-10-11T13:00:00.000Z,Hull City,Everton,9,10,0.523,2.77,,,rapidapi
 2026-10-11T15:29:15.046973,apify_16363878,E0,2026-10-11T15:30:00+00:00,Liverpool FC,Manchester City,10,9,0.621,3.2,1.6153846153846154,2.3,apify,0.587,0.003,-0.128
+2026-12-29T18:36:37.079969,sofa_16363750,E0,2026-12-29T19:30:00+00:00,Hull City,Leeds United,10,11,0.51,2.71,1.9090909090909092,1.9090909090909092,sofascore,0.5,-0.027,-0.064
+2026-12-29T18:36:39.198432,sofa_16363755,E0,2026-12-29T19:30:00+00:00,Tottenham Hotspur,Brighton & Hove Albion,11,11,0.552,2.89,1.8,2.0,sofascore,0.526,-0.006,-0.105

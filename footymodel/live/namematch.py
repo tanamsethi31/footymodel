@@ -9,12 +9,15 @@ from __future__ import annotations
 
 from difflib import SequenceMatcher
 
-# Understat already uses full names ("Manchester City", "Tottenham") that
-# fuzzy-match fine against most sources. Only hardcode genuine mismatches
-# discovered in practice — verify against live API-Football data once a key
-# is available (`python -m footymodel.live.engine --verify-leagues`) and add
-# entries here as they surface, rather than guessing upfront.
-TEAM_OVERRIDES: dict[str, str] = {}
+TEAM_OVERRIDES = {
+    "Leeds United": "Leeds",
+    "Hull City": "Hull",
+    "Tottenham Hotspur": "Tottenham",
+    "Spurs": "Tottenham",
+    "Brighton & Hove Albion": "Brighton",
+    "Brighton and Hove Albion": "Brighton",
+    "Man City": "Manchester City",
+}
 
 
 def _similarity(a: str, b: str) -> float:
@@ -23,9 +26,7 @@ def _similarity(a: str, b: str) -> float:
 
 def best_match(query: str, candidates: list[str], threshold: float = 0.6) -> str | None:
     """Best fuzzy match for `query` among `candidates`, or None if nothing clears
-    `threshold`. Checks TEAM_OVERRIDES first for known-tricky names."""
-    if query in TEAM_OVERRIDES and TEAM_OVERRIDES[query] in candidates:
-        return TEAM_OVERRIDES[query]
+    `threshold`."""
     if not candidates:
         return None
     scored = [(c, _similarity(query, c)) for c in candidates]
@@ -35,7 +36,19 @@ def best_match(query: str, candidates: list[str], threshold: float = 0.6) -> str
 
 
 def match_team(api_team_name: str, understat_team_names: list[str]) -> str | None:
-    return best_match(api_team_name, understat_team_names, threshold=0.55)
+    def canonical(name: str) -> str:
+        name = name.strip().casefold()
+        return aliases.get(name, name)
+
+    aliases = {key.casefold(): value.casefold() for key, value in TEAM_OVERRIDES.items()}
+    target = canonical(api_team_name)
+    for candidate in understat_team_names:
+        if candidate.casefold() == api_team_name.strip().casefold():
+            return candidate
+    matches = [team for team in understat_team_names if canonical(team) == target]
+    if matches or target in aliases.values():
+        return matches[0] if len(matches) == 1 else None
+    return best_match(api_team_name, understat_team_names, threshold=0.75)
 
 
 def match_player(api_player_name: str, roster_names: dict) -> int | None:
