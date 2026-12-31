@@ -1,29 +1,8 @@
 {
-  "refreshed_at": "2026-12-29T16:23:02.249473+00:00",
+  "refreshed_at": "2026-12-31T16:14:10.863213+00:00",
   "horizon_days": 10,
   "source": "fantasy-premier-league",
   "fixtures": [
-    {
-      "fixture_id": "fpl_176",
-      "league_id": 39,
-      "home": "Hull City",
-      "away": "Leeds",
-      "kickoff": "2026-12-29T19:30:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_180",
-      "league_id": 39,
-      "home": "Spurs",
-      "away": "Brighton",
-      "kickoff": "2026-12-29T19:30:00+00:00"
-    },
-    {
-      "fixture_id": "fpl_174",
-      "league_id": 39,
-      "home": "Everton",
-      "away": "Man City",
-      "kickoff": "2026-12-29T20:15:00+00:00"
-    },
     {
       "fixture_id": "fpl_172",
       "league_id": 39,
