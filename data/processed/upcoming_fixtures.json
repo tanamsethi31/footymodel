@@ -1,11 +1,5 @@
 [
   {
-    "fixture_id": "fpl_186",
-    "home": "Leeds",
-    "away": "Everton",
-    "kickoff": "2027-01-01T20:00:00+00:00"
-  },
-  {
     "fixture_id": "fpl_184",
     "home": "Brighton",
     "away": "Man Utd",

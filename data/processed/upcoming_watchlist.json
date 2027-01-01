@@ -1,40 +1,6 @@
 {
   "fixtures": [
     {
-      "fixture_id": "fpl_186",
-      "home": "Leeds",
-      "away": "Everton",
-      "kickoff": "2027-01-01T20:00:00+00:00",
-      "home_watch": [
-        {
-          "player": "Dominic Calvert-Lewin",
-          "p_shots_gt0.5": 0.852
-        },
-        {
-          "player": "Noah Okafor",
-          "p_shots_gt0.5": 0.809
-        },
-        {
-          "player": "Anton Stach",
-          "p_shots_gt0.5": 0.77
-        }
-      ],
-      "away_watch": [
-        {
-          "player": "Thierno Barry",
-          "p_shots_gt0.5": 0.822
-        },
-        {
-          "player": "Tyrique George",
-          "p_shots_gt0.5": 0.806
-        },
-        {
-          "player": "Brennan Johnson",
-          "p_shots_gt0.5": 0.741
-        }
-      ]
-    },
-    {
       "fixture_id": "us_31361",
       "home": "Arsenal",
       "away": "Ipswich",
